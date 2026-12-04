@@ -3,76 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AfterRing | After-hours call answering for HVAC and plumbing shops</title>
-<meta name="description" content="AfterRing answers the calls your shop misses after hours, takes the job details and texts them to you right away. $149/month, first 7 days free.">
+<title>AfterRing | After-hours call answering for HVAC & plumbing shops</title>
+<meta name="description" content="AfterRing answers the calls your shop misses after hours, takes the job details and texts them to you in seconds. $149/month, first 3 days free.">
+<meta property="og:title" content="AfterRing | Never lose an after-hours call again">
+<meta property="og:description" content="We answer the calls you miss after hours and text you the job. Built for HVAC and plumbing shops.">
+<meta property="og:image" content="https://afterringhq.com/og-image.png">
+<meta property="og:url" content="https://afterringhq.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
   :root{
-    --night:#0e1726; --night2:#152238; --ink:#e9eef6; --muted:#9fb0c7;
-    --amber:#f5a524; --amber2:#ffcf70; --line:#24344f; --card:#121d30;
+    --night:#0b1220; --night2:#111a2c; --card:#131e33; --line:#22314d;
+    --ink:#eef2f8; --muted:#9aabc4; --amber:#f5a524; --amber2:#ffd27a; --green:#3ecf8e;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--night);color:var(--ink);line-height:1.6;font-size:17px}
+  body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--night);color:var(--ink);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
   a{color:inherit}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-  header{position:sticky;top:0;background:rgba(14,23,38,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.3px;text-decoration:none}
-  .logo .dot{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--amber),var(--amber2));display:grid;place-items:center}
-  .logo .dot svg{width:16px;height:16px}
-  .logo span{color:var(--amber)}
-  .nav a.btn{padding:10px 18px;font-size:15px}
-  .btn{display:inline-block;background:var(--amber);color:#1a1205;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:10px;transition:transform .15s,background .15s}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:-.4px;text-decoration:none}
+  .logo img{height:32px;width:auto}
+  .logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--amber),var(--amber2));display:grid;place-items:center}
+  .logo .mark svg{width:17px;height:17px}
+  .logo b{color:var(--amber);font-weight:800}
+  .navlinks{display:flex;gap:28px;font-size:15px;color:var(--muted)}
+  .navlinks a{text-decoration:none}.navlinks a:hover{color:var(--ink)}
+
+  .btn{display:inline-block;background:var(--amber);color:#1a1205;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:12px;transition:transform .15s,background .15s,box-shadow .15s;box-shadow:0 8px 24px rgba(245,165,36,.18)}
   .btn:hover{background:var(--amber2);transform:translateY(-1px)}
-  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .btn.sm{padding:10px 18px;font-size:15px}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none}
   .btn.ghost:hover{background:var(--night2)}
-  .hero{padding:96px 0 72px;background:radial-gradient(ellipse 70% 60% at 80% 0%,rgba(245,165,36,.14),transparent 60%)}
-  .eyebrow{color:var(--amber);font-weight:700;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:18px}
-  h1{font-size:clamp(36px,5.5vw,58px);line-height:1.08;letter-spacing:-1.5px;max-width:780px;margin-bottom:22px}
+
+  .hero{padding:88px 0 72px;background:radial-gradient(ellipse 60% 70% at 85% 10%,rgba(245,165,36,.16),transparent 60%),radial-gradient(ellipse 50% 50% at 0% 100%,rgba(62,207,142,.06),transparent 60%)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(245,165,36,.1);border:1px solid rgba(245,165,36,.3);color:var(--amber2);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;margin-bottom:22px;letter-spacing:.3px}
+  .pill i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(62,207,142,.18)}
+  h1{font-size:clamp(38px,5.4vw,60px);line-height:1.05;letter-spacing:-1.8px;margin-bottom:22px}
   h1 em{font-style:normal;color:var(--amber)}
-  .lead{font-size:20px;color:var(--muted);max-width:640px;margin-bottom:34px}
+  .lead{font-size:20px;color:var(--muted);max-width:600px;margin-bottom:32px}
   .ctas{display:flex;gap:14px;flex-wrap:wrap}
   .note{margin-top:18px;font-size:14px;color:var(--muted)}
-  section{padding:80px 0;border-top:1px solid var(--line)}
-  h2{font-size:clamp(28px,3.6vw,38px);letter-spacing:-.8px;line-height:1.15;margin-bottom:14px}
-  .sub{color:var(--muted);max-width:620px;margin-bottom:44px}
+  .note b{color:var(--ink)}
+
+  /* phone mockup */
+  .phone{width:310px;margin-left:auto;background:#05080f;border:10px solid #1c2740;border-radius:44px;padding:18px 14px 26px;box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 1px #2a3a5c}
+  .phone .bar{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);padding:0 8px 14px}
+  .phone .who{text-align:center;font-size:13px;color:var(--muted);margin-bottom:14px}
+  .phone .who b{display:block;color:var(--ink);font-size:15px}
+  .msg{background:#1d2a44;border-radius:18px 18px 18px 6px;padding:12px 14px;font-size:14px;line-height:1.45;margin-bottom:10px}
+  .msg .t{color:var(--amber2);font-weight:700;display:block;margin-bottom:4px}
+  .msg.urgent{border-left:3px solid #ff6b5b}
+  .stamp{font-size:11px;color:var(--muted);margin:-4px 0 12px 6px}
+  .hero-img{border-radius:24px}
+
+  section{padding:88px 0;border-top:1px solid var(--line)}
+  .eyebrow{color:var(--amber);font-weight:700;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:12px}
+  h2{font-size:clamp(30px,3.8vw,42px);letter-spacing:-1px;line-height:1.12;margin-bottom:14px}
+  .sub{color:var(--muted);max-width:640px;margin-bottom:48px;font-size:18px}
+
   .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
-  .num{width:36px;height:36px;border-radius:50%;background:rgba(245,165,36,.15);color:var(--amber);display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
   .card h3{font-size:19px;margin-bottom:8px}
   .card p{color:var(--muted);font-size:16px}
-  .problem{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
-  .sms{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;max-width:380px;margin-left:auto;box-shadow:0 20px 60px rgba(0,0,0,.35)}
-  .sms .top{font-size:13px;color:var(--muted);text-align:center;margin-bottom:14px}
-  .bubble{background:#1e2c45;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:15px;line-height:1.5}
-  .bubble b{color:var(--amber2)}
-  .time{font-size:12px;color:var(--muted);margin-top:8px}
+  .num{width:38px;height:38px;border-radius:50%;background:rgba(245,165,36,.14);color:var(--amber);display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+  .ico{width:44px;height:44px;border-radius:12px;background:rgba(245,165,36,.12);display:grid;place-items:center;margin-bottom:16px}
+  .ico svg{width:22px;height:22px;stroke:var(--amber)}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .call{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+  .line{display:flex;gap:12px;margin-bottom:14px;font-size:15px}
+  .line b{flex:0 0 74px;color:var(--muted);font-weight:600}
+  .line.ai span{color:var(--ink)}
+  .line.caller span{color:var(--amber2)}
+  .tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin-bottom:16px}
+
   ul.checks{list-style:none;display:grid;gap:12px}
-  ul.checks li{padding-left:30px;position:relative;color:var(--ink)}
-  ul.checks li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:rgba(245,165,36,.18)}
-  ul.checks li::after{content:"";position:absolute;left:6px;top:9px;width:6px;height:9px;border:solid var(--amber);border-width:0 2px 2px 0;transform:rotate(45deg)}
-  .price{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-  .pricebox{background:linear-gradient(180deg,#16243c,#111b2e);border:1px solid #33496b;border-radius:20px;padding:36px}
-  .amount{font-size:56px;font-weight:800;letter-spacing:-2px}
+  ul.checks li{padding-left:32px;position:relative}
+  ul.checks li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:rgba(62,207,142,.16)}
+  ul.checks li::after{content:"";position:absolute;left:7px;top:8px;width:6px;height:10px;border:solid var(--green);border-width:0 2px 2px 0;transform:rotate(45deg)}
+
+  .pricebox{background:linear-gradient(180deg,#16233c,#0f1829);border:1px solid #34496e;border-radius:24px;padding:40px;position:relative;overflow:hidden}
+  .pricebox::after{content:"";position:absolute;right:-80px;top:-80px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(245,165,36,.22),transparent 70%)}
+  .amount{font-size:60px;font-weight:800;letter-spacing:-2px}
   .amount small{font-size:18px;color:var(--muted);font-weight:500;letter-spacing:0}
-  .pricebox .trial{display:inline-block;margin:6px 0 22px;background:rgba(245,165,36,.15);color:var(--amber2);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px}
-  .pricebox .btn{width:100%;text-align:center;margin-top:26px}
-  details{border-bottom:1px solid var(--line);padding:20px 0}
+  .trial{display:inline-block;margin:8px 0 24px;background:rgba(62,207,142,.14);color:var(--green);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+  .pricebox .btn{width:100%;text-align:center;margin-top:28px}
+
+  details{border-bottom:1px solid var(--line);padding:22px 0}
   details:first-of-type{border-top:1px solid var(--line)}
   summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
   summary::-webkit-details-marker{display:none}
   summary::after{content:"+";color:var(--amber);font-size:24px;line-height:1}
   details[open] summary::after{content:"–"}
   details p{color:var(--muted);margin-top:10px;max-width:760px}
-  .final{text-align:center;padding:96px 0}
-  .final .lead{margin:0 auto 30px}
-  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+
+  .final{text-align:center;padding:100px 0;background:radial-gradient(ellipse 50% 80% at 50% 100%,rgba(245,165,36,.12),transparent 70%)}
+  .final .lead{margin:0 auto 32px}
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-  @media (max-width:820px){
-    .grid3,.problem,.price{grid-template-columns:1fr}
-    .sms{margin:0}
-    .hero{padding:64px 0 52px}
-    section{padding:60px 0}
+
+  @media (max-width:900px){
+    .hero-grid,.split{grid-template-columns:1fr}
+    .phone{margin:0 auto}
+    .grid3{grid-template-columns:1fr}
+    .navlinks{display:none}
+    .hero{padding:56px 0}
+    section{padding:64px 0}
   }
 </style>
 </head>
@@ -81,114 +123,153 @@
 <header>
   <div class="wrap nav">
     <a href="#" class="logo" aria-label="AfterRing home">
-      <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1205" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
-      After<span>Ring</span>
+      <img src="logo.png" alt="AfterRing" onerror="this.remove();document.getElementById('textlogo').style.display='flex'">
+      <span id="textlogo" style="display:none;align-items:center;gap:10px">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1205" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        After<b>Ring</b>
+      </span>
     </a>
-    <a class="btn" href="mailto:samy@afterringhq.com?subject=Free%207-day%20trial">Start free trial</a>
+    <nav class="navlinks">
+      <a href="#how">How it works</a>
+      <a href="#hear">What callers hear</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn sm" href="mailto:samy@afterringhq.com?subject=Free%203-day%20trial">Start free trial</a>
   </div>
 </header>
 
 <main>
   <div class="hero">
-    <div class="wrap">
-      <p class="eyebrow">For HVAC &amp; plumbing shops</p>
-      <h1>We answer the calls you miss <em>after hours</em>, and text you the job.</h1>
-      <p class="lead">When your office is closed, a no-heat or burst-pipe call usually goes to voicemail, and the caller rings the next shop. AfterRing picks up, takes the details and sends them to your phone in seconds.</p>
-      <div class="ctas">
-        <a class="btn" href="mailto:samy@afterringhq.com?subject=Free%207-day%20trial">Try it free for 7 days</a>
-        <a class="btn ghost" href="mailto:samy@afterringhq.com?subject=Demo%20line">Hear the demo line</a>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i></i>Answering after hours, every night</span>
+        <h1>We answer the calls you miss <em>after hours</em>, and text you the job.</h1>
+        <p class="lead">When your office is closed, a no-heat or burst-pipe call usually goes to voicemail, and the caller rings the next shop. AfterRing picks up, takes the details and sends them to your phone in seconds.</p>
+        <div class="ctas">
+          <a class="btn" href="mailto:samy@afterringhq.com?subject=Free%203-day%20trial">Try it free for 3 days</a>
+          <a class="btn ghost" href="mailto:samy@afterringhq.com?subject=Demo%20line">Hear the demo line</a>
+        </div>
+        <p class="note"><b>$149/month</b> after the trial · No setup fee · No contract</p>
       </div>
-      <p class="note">$149/month after the trial. No setup fee, no contract.</p>
+      <div>
+        <img class="hero-img" src="hero.png" alt="" onerror="this.remove();document.getElementById('phone').style.display='block'">
+        <div class="phone" id="phone" style="display:none" aria-label="Example text messages">
+          <div class="bar"><span>9:47</span><span>●●● 5G</span></div>
+          <div class="who"><b>AfterRing</b>Job alerts</div>
+          <div class="msg urgent"><span class="t">🔥 Urgent · after-hours call</span>Maria Lopez · (865) 555-0142<br>1204 Ridge Ave, Knoxville<br>Furnace won't turn on, house is 58°F, elderly parent at home.</div>
+          <div class="stamp">9:47 PM · example</div>
+          <div class="msg"><span class="t">After-hours call</span>Dan Price · (865) 555-0198<br>Water heater leaking in garage. OK with a call first thing tomorrow.</div>
+          <div class="stamp">11:12 PM · example</div>
+        </div>
+      </div>
     </div>
   </div>
 
   <section>
-    <div class="wrap problem">
-      <div>
-        <h2>Every unanswered call is a job someone else gets.</h2>
-        <p class="sub" style="margin-bottom:28px">Homeowners with a dead furnace don't leave a voicemail and wait until morning. They keep calling down the list. AfterRing makes sure your shop is the one that answers.</p>
-        <ul class="checks">
-          <li>Answers every call that comes in after hours, weekends and holidays</li>
-          <li>Gets the caller's name, number, address and what's wrong</li>
-          <li>Texts you the job right away so you decide what to do</li>
-          <li>Gives gas or carbon monoxide callers the safety steps first</li>
-          <li>Keeps your existing business number</li>
-        </ul>
-      </div>
-      <div class="sms" aria-label="Example text message">
-        <p class="top">Example text you'd receive</p>
-        <div class="bubble">
-          <b>New after-hours call</b><br>
-          Maria Lopez, (865) 555-0142<br>
-          1204 Ridge Ave, Knoxville<br>
-          Furnace not turning on, house is 58°F. Has an elderly parent at home. Wants someone tonight or first thing tomorrow.
-        </div>
-        <p class="time">Sent 9:47 PM · example only</p>
+    <div class="wrap">
+      <p class="eyebrow">The problem</p>
+      <h2>Every unanswered call is a job someone else gets.</h2>
+      <p class="sub">Homeowners with a dead furnace or a leak don't leave a voicemail and wait until morning. They keep calling down the list until someone picks up.</p>
+      <div class="grid3">
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Nights & weekends</h3><p>Most emergencies happen when the office is closed: evenings, Sundays and holidays.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M8 5v14M16 5v14M3 19h18"/></svg></div><h3>On a job, can't pick up</h3><p>Even during the day, your techs are under a house or on a roof when the phone rings.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7l-10 10M7 7h10v10"/></svg></div><h3>The caller moves on</h3><p>A voicemail feels like a closed door. The next shop that answers gets the repair.</p></div>
       </div>
     </div>
   </section>
 
-  <section>
+  <section id="how">
     <div class="wrap">
-      <h2>How it works</h2>
-      <p class="sub">Set up in about a day. You don't need new phones or new software.</p>
+      <p class="eyebrow">How it works</p>
+      <h2>Live in about a day. Nothing new to learn.</h2>
+      <p class="sub">No new phones, no app, no software. You keep your number.</p>
       <div class="grid3">
-        <div class="card"><div class="num">1</div><h3>We set up your line</h3><p>We create an answering agent with your shop's name, service area and the questions you want asked.</p></div>
-        <div class="card"><div class="num">2</div><h3>You forward missed calls</h3><p>Turn on call forwarding for unanswered or after-hours calls. Your number stays the same.</p></div>
-        <div class="card"><div class="num">3</div><h3>You get the job by text</h3><p>Every call ends with a text to you with the caller's details, so you can call back or dispatch.</p></div>
+        <div class="card"><div class="num">1</div><h3>We set up your line</h3><p>An answering agent with your shop's name, service area and the questions you want asked.</p></div>
+        <div class="card"><div class="num">2</div><h3>You forward missed calls</h3><p>Turn on call forwarding for unanswered or after-hours calls. Takes two minutes on your phone.</p></div>
+        <div class="card"><div class="num">3</div><h3>You get the job by text</h3><p>Every call ends with a text: name, number, address and the problem, so you can call back or dispatch.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hear">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">What callers hear</p>
+        <h2>Calm, quick, and it gets the details right.</h2>
+        <p class="sub" style="margin-bottom:28px">The agent greets callers with your shop's name, tells them the call is recorded, and never pretends to be a person.</p>
+        <ul class="checks">
+          <li>Collects name, callback number, address and the problem</li>
+          <li>Flags urgent calls (no heat, active leaks, vulnerable people)</li>
+          <li>Gas smell or CO alarm? Safety instructions first, then your alert</li>
+          <li>Never quotes prices or promises arrival times</li>
+          <li>Reads the details back so nothing is wrong</li>
+        </ul>
+      </div>
+      <div class="call">
+        <span class="tag">Example call · 8:42 PM</span>
+        <div class="line ai"><b>Agent</b><span>Thanks for calling Example Heating and Air. Our office is closed right now and I'm the after-hours assistant. This call is recorded. What's going on?</span></div>
+        <div class="line caller"><b>Caller</b><span>Our heat just stopped and it's getting really cold in here.</span></div>
+        <div class="line ai"><b>Agent</b><span>I'm sorry, let's get this to the team. Can I get your name and the best number to reach you?</span></div>
+        <div class="line caller"><b>Caller</b><span>Maria, 865-555-0142.</span></div>
+        <div class="line ai"><b>Agent</b><span>Thanks Maria. Is anyone at home who's elderly, very young or unwell?</span></div>
+        <div class="line caller"><b>Caller</b><span>My mom, she's 82.</span></div>
+        <div class="line ai"><b>Agent</b><span>Understood. I'm marking this urgent and sending it to the on-call technician right now.</span></div>
       </div>
     </div>
   </section>
 
   <section id="pricing">
-    <div class="wrap price">
+    <div class="wrap split">
       <div>
-        <h2>One simple price</h2>
-        <p class="sub" style="margin-bottom:24px">If AfterRing saves you even one job a month, it has paid for itself. Try it for a week first and decide.</p>
+        <p class="eyebrow">Pricing</p>
+        <h2>One simple price.</h2>
+        <p class="sub" style="margin-bottom:28px">One saved repair job a month covers it. Try it for 3 days first and decide.</p>
         <ul class="checks">
           <li>Unlimited after-hours answering</li>
           <li>Instant text summary of every call</li>
           <li>Emergency and safety handling</li>
-          <li>Changes to your script anytime</li>
+          <li>Script changes anytime, just email us</li>
         </ul>
       </div>
       <div class="pricebox">
         <div class="amount">$149<small> / month</small></div>
-        <span class="trial">First 7 days free</span>
+        <span class="trial">First 3 days free</span>
         <ul class="checks">
           <li>No setup fee</li>
           <li>No contract, cancel anytime</li>
           <li>Live in about a day</li>
         </ul>
-        <a class="btn" href="mailto:samy@afterringhq.com?subject=Free%207-day%20trial">Start your free week</a>
+        <a class="btn" href="mailto:samy@afterringhq.com?subject=Free%203-day%20trial">Start your free trial</a>
       </div>
     </div>
   </section>
 
-  <section>
+  <section id="faq">
     <div class="wrap">
+      <p class="eyebrow">FAQ</p>
       <h2>Questions</h2>
       <p class="sub">Anything else, email <a href="mailto:samy@afterringhq.com">samy@afterringhq.com</a>.</p>
-      <details><summary>Is it a person or an AI?</summary><p>It's an AI voice agent. It tells callers the call is recorded and never pretends to be a person. Ask us for the demo line and call it yourself to hear how it sounds before you decide.</p></details>
+      <details><summary>Is it a person or an AI?</summary><p>It's an AI voice agent. It tells callers the call is recorded and never pretends to be a person. Ask us for the demo line and call it yourself before you decide.</p></details>
       <details><summary>What happens with emergencies?</summary><p>If a caller mentions a gas smell or a carbon monoxide alarm, the agent first tells them to leave the house and call 911 or their gas company, then takes their details and texts you right away.</p></details>
       <details><summary>Do I need a new phone number?</summary><p>No. You keep your number and turn on call forwarding for calls you don't answer or for after-hours. You can turn it off anytime.</p></details>
       <details><summary>Can it book jobs into my calendar?</summary><p>It takes the job details and texts them to you, so you stay in control of your schedule. If you want something different, tell us and we'll see what fits your setup.</p></details>
-      <details><summary>What if I want to stop?</summary><p>Email us and we'll cancel. There's no contract and no cancellation fee. Turn off call forwarding and you're back to how things were.</p></details>
+      <details><summary>What if I want to stop?</summary><p>Email us and we'll cancel. No contract and no cancellation fee. Turn off call forwarding and you're back to how things were.</p></details>
     </div>
   </section>
 
   <section class="final">
     <div class="wrap">
       <h2>Stop losing the night calls.</h2>
-      <p class="lead">Try AfterRing free for 7 days. If it isn't worth it, cancel before the week ends and pay nothing.</p>
-      <a class="btn" href="mailto:samy@afterringhq.com?subject=Free%207-day%20trial">Start your free week</a>
+      <p class="lead">Try AfterRing free for 3 days. If it isn't worth it, cancel before the trial ends and pay nothing.</p>
+      <a class="btn" href="mailto:samy@afterringhq.com?subject=Free%203-day%20trial">Start your free trial</a>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 AfterRing</span>
+    <span>© 2026 AfterRing · After-hours call answering for HVAC &amp; plumbing shops</span>
     <span><a href="mailto:samy@afterringhq.com">samy@afterringhq.com</a></span>
   </div>
 </footer>

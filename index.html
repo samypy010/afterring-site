@@ -371,6 +371,9 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radiu
 .final .full{grid-column:1/-1}
 .final form .btn{height:50px;border-radius:14px}
 .final .note{font-size:.8rem;color:#5d6684;margin-top:16px;position:relative}
+.form-err{font-size:.86rem;color:#dc2626;text-align:center;padding:0 8px}
+.form-err:empty{display:none}
+.form-err a{color:inherit;text-decoration:underline}
 .ok{grid-column:1/-1;display:none;padding:28px;text-align:center}
 .ok svg{width:42px;height:42px;margin:0 auto 10px;color:var(--green)}
 .ok b{display:block;font-size:1.2rem;font-weight:500;letter-spacing:-.02em;margin-bottom:4px}
@@ -839,8 +842,10 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
           <option value="">Your trade</option><option>Plumbing</option><option>HVAC</option><option>Roofing</option><option>Electrical</option><option>Cleaning</option><option>Landscaping</option><option>Pest control</option><option>Other</option>
         </select>
         <input name="city" placeholder="City, State" aria-label="City and state">
-        <button class="btn btn-dark full" type="submit">Start my free trial <svg><use href="#i-arrow"/></svg></button>
-        <div class="ok" id="ok"><svg><use href="#i-checkc"/></svg><b>You're in.</b><p>Your email app should open with your details. Hit send and we'll be in touch within one business day.</p></div>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button class="btn btn-dark full" type="submit" id="formBtn">Start my free trial <svg><use href="#i-arrow"/></svg></button>
+        <p class="form-err full" id="formErr" role="alert"></p>
+        <div class="ok" id="ok" role="status"><svg><use href="#i-checkc"/></svg><b>You're in.</b><p>Thanks! We got your details and will email you within one business day to set up your 3-day trial.</p></div>
       </form>
       <p class="note">No card required · We never share your info</p>
       <div class="final-bar">
@@ -960,14 +965,34 @@ $('heroForm').addEventListener('submit', e => {
   setTimeout(() => $('form').name.focus({preventScroll:true}), 700);
 });
 
-// signup -> email (swap for Formspree / Tally later)
-$('form').addEventListener('submit', e => {
+// signup -> FormSubmit (emails each signup to CONFIG.email)
+$('form').addEventListener('submit', async e => {
   e.preventDefault();
-  const d = Object.fromEntries(new FormData(e.target));
-  const body = `Name: ${d.name}\nBusiness: ${d.business}\nEmail: ${d.email}\nTrade: ${d.trade}\nCity: ${d.city || '-'}`;
-  location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('Free trial: ' + d.business)}&body=${encodeURIComponent(body)}`;
-  [...e.target.children].forEach(c => { if (c.id !== 'ok') c.style.display = 'none'; });
-  $('ok').style.display = 'block';
+  const f = e.target, btn = $('formBtn'), err = $('formErr');
+  const d = Object.fromEntries(new FormData(f));
+  if (d._honey) return; // bot
+  err.textContent = '';
+  btn.disabled = true; btn.style.opacity = .6; btn.firstChild.textContent = 'Sending… ';
+  try {
+    const res = await fetch(`https://formsubmit.co/ajax/${CONFIG.email}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        _subject: `New AfterRing trial signup: ${d.business}`,
+        _template: 'table',
+        _replyto: d.email,
+        Name: d.name, Business: d.business, Email: d.email, Trade: d.trade, City: d.city || '-',
+        Page: location.href
+      })
+    });
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok || String(j.success) === 'false') throw new Error(j.message || 'send failed');
+    [...f.children].forEach(c => { if (c.id !== 'ok') c.style.display = 'none'; });
+    $('ok').style.display = 'block';
+  } catch (_) {
+    btn.disabled = false; btn.style.opacity = 1; btn.firstChild.textContent = 'Start my free trial ';
+    err.innerHTML = `Something went wrong. Please email us at <a href="mailto:${CONFIG.email}?subject=${encodeURIComponent('Free trial: ' + (d.business||''))}">${CONFIG.email}</a> instead.`;
+  }
 });
 </script>
 </body>

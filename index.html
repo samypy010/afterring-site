@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AfterRing | Missed-call text-back for home-service pros</title>
-<meta name="description" content="AfterRing texts back every missed call in seconds and sends you the lead, so plumbers, HVAC techs, roofers and other home-service pros stop losing jobs while they're on the job.">
-<meta property="og:title" content="AfterRing | Every missed call, answered.">
-<meta property="og:description" content="Instant text-back for every missed call. Built for home-service businesses.">
+<title>AfterRing | Websites for local businesses, built before you pay</title>
+<meta name="description" content="AfterRing builds fast, phone-friendly websites for barbers, salons, pressure washing, landscaping and other local businesses. See a free sample of your site first, then pay once.">
+<meta property="og:title" content="AfterRing | Your new website, built before you pay.">
+<meta property="og:description" content="Free sample homepage first. One-time price. Built for local businesses.">
 <meta name="theme-color" content="#f7f8fa">
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var t=localStorage.getItem("ar-theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t})()</script>
@@ -458,6 +458,20 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
 .rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* sample website mock inside the hero phone */
+.site{flex:1;display:flex;flex-direction:column;gap:10px;padding:12px 12px 14px;opacity:0;transform:translateY(10px);transition:opacity .6s var(--ease),transform .6s var(--ease);font-size:.78rem}
+.site.show{opacity:1;transform:none}
+.site-url{align-self:center;font-size:.66rem;color:#6b6b70;background:#f1f1f3;border-radius:8px;padding:4px 10px}
+.site-hero{border-radius:16px;padding:16px 14px;background:linear-gradient(150deg,#1d2433,#3b5bfd);color:#fff;display:flex;flex-direction:column;gap:4px}
+.site-hero small{font-size:.58rem;letter-spacing:.08em;opacity:.7}.site-hero b{font-size:1.15rem;font-weight:600;letter-spacing:-.02em}.site-hero span{font-size:.74rem;opacity:.85}
+.site-hero em{font-style:normal;align-self:flex-start;margin-top:8px;background:#ff6a1a;color:#fff;font-weight:600;font-size:.74rem;padding:6px 12px;border-radius:20px}
+.site-rev{display:flex;align-items:center;gap:6px;font-size:.72rem;color:#3c3c43}.site-rev b{color:#000}
+.site-rev .stars{display:flex;gap:1px;color:#f5a623}.site-rev .stars svg{width:11px;height:11px}
+.site-list{display:flex;flex-direction:column;border:1px solid #ececef;border-radius:12px;overflow:hidden}
+.site-list div{display:flex;justify-content:space-between;padding:8px 11px;border-top:1px solid #ececef}.site-list div:first-child{border-top:0}
+.site-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:.7rem;color:#3c3c43}
+.site-foot em{font-style:normal;background:#16a34a;color:#fff;font-weight:600;padding:5px 12px;border-radius:20px}
 </style>
 </head>
 <body>
@@ -484,10 +498,14 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
   <symbol id="i-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.4 8.4a2.1 2.1 0 1 1-3-3L12 9"/><path d="M17.6 15 22 10.6M20.9 11.7 12.3 3.1a2 2 0 0 0-1.4-.6H8l4 4v2.6l3.4 3.4h2.6l2.9 2.9"/></symbol>
   <symbol id="i-door" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V4h14v17M5 9h14M5 14h14"/></symbol>
   <symbol id="i-logo" viewBox="0 0 24 24" fill="#fff"><path d="M6 3C4.8 3 4 3.9 4 5c0 8.3 6.7 15 15 15 1.1 0 2-.8 2-2v-3l-4.5-1.8-2 2.2c-2.5-1.3-4.6-3.4-5.9-5.9l2.2-2L9 3z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
 </svg>
 
 <div class="announce">
-  <div class="wrap"><span>For home-service pros</span><i></i><a href="#start">Try AfterRing free for 3 days →</a></div>
+  <div class="wrap"><span>For local businesses</span><i></i><a href="#start">Get a free sample homepage →</a></div>
   <button aria-label="Dismiss" onclick="this.parentElement.remove()">×</button>
 </div>
 
@@ -496,13 +514,13 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
     <div class="nav-l">
       <a href="#" class="logo" aria-label="AfterRing home"><span class="logo-mark"><svg><use href="#i-logo"/></svg></span>AfterRing</a>
       <div class="nav-links">
-        <a href="#how">How it works</a><a href="#features">Features</a><a href="#calculator">Calculator</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+        <a href="#how">How it works</a><a href="#features">What you get</a><a href="#calculator">Calculator</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
       </div>
     </div>
     <div class="nav-r">
       <button class="theme-btn" id="themeBtn" aria-label="Switch light or dark mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
       <a href="#pricing" class="btn btn-gray">See pricing</a>
-      <a href="#start" class="btn btn-orange">Start free trial</a>
+      <a href="#start" class="btn btn-orange">Get my free sample</a>
     </div>
   </div>
 </nav>
@@ -510,58 +528,56 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
 <header class="hero">
   <div class="hero-glow"></div>
   <div class="wrap">
-    <div class="badge rv"><b>New</b>Instant text-back for missed calls</div>
-    <h1 class="rv">Every missed call,<br>answered.</h1>
-    <p class="sub rv">You're on a roof. Your phone rings. AfterRing texts the caller back in seconds and sends you the lead, so the job doesn't go to the next name on Google.</p>
+    <div class="badge rv"><b>New</b>See your website before you pay</div>
+    <h1 class="rv">Your new website,<br>built before you pay.</h1>
+    <p class="sub rv">Most people find a local business on Google, then check its website. We build a fast, phone-friendly site for your shop first, for free. Like it? It's yours for one simple price.</p>
 
-    <div class="stage rv" aria-label="Demo: a missed call gets an instant text-back">
+    <div class="stage rv" aria-label="Example: a free sample website for a local barber shop">
       <div class="grain"></div>
       <div class="stage-rings"><i></i><i></i><i></i></div>
-      <div class="chip chip-1" id="c1"><div class="ic"><svg><use href="#i-missed"/></svg></div><div><b>Missed call</b><small>(512) 555-0143 · 2:14 PM</small></div></div>
-      <div class="chip chip-2" id="c2"><div class="ic"><svg><use href="#i-bolt"/></svg></div><div><b>Text sent automatically</b><small class="mono">after 0:04</small></div></div>
+      <div class="chip chip-1" id="c1"><div class="ic"><svg><use href="#i-pin"/></svg></div><div><b>Found on Google Maps</b><small>4.8★ · 96 reviews · no website</small></div></div>
+      <div class="chip chip-2" id="c2"><div class="ic"><svg><use href="#i-bolt"/></svg></div><div><b>Free sample built</b><small class="mono">in about 1 day</small></div></div>
       <div class="phone">
         <div class="screen">
           <div class="island"></div>
-          <div class="status"><span>2:14</span><span class="r"><svg viewBox="0 0 18 10" fill="#000"><rect x="0" y="6" width="3" height="4" rx="1"/><rect x="5" y="4" width="3" height="6" rx="1"/><rect x="10" y="2" width="3" height="8" rx="1"/><rect x="15" y="0" width="3" height="10" rx="1"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#000" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="2" fill="#000"/><rect x="24" y="4" width="2" height="4" rx="1" fill="#000" opacity=".4"/></svg></span></div>
-          <div class="call" id="call">
-            <div class="av">JR</div><h4>Jessica R.</h4><p id="callStatus">mobile</p>
-            <div class="call-btns"><div class="d"><svg style="transform:rotate(135deg)"><use href="#i-phone"/></svg></div><div class="a"><svg><use href="#i-phone"/></svg></div></div>
-          </div>
-          <div class="chat-head"><div class="av">JR</div><span>Jessica R. ›</span></div>
-          <div class="chat">
-            <div class="msg sys" data-d="0">Missed call · Today 2:14 PM</div>
-            <div class="msg out" data-d="900">Hey! Sorry we missed you, this is Summit Plumbing. We're on a job right now. What can we help with?</div>
-            <div class="typing" id="typing"><i></i><i></i><i></i></div>
-            <div class="msg in" data-d="2700">Water heater is leaking in the garage 😩 can someone come today?</div>
-            <div class="msg out" data-d="4000">On it. What's the address? We'll call you within 15 min to set a time.</div>
-            <div class="msg in" data-d="5500">1408 Maple Dr, Austin. Thank you!!</div>
+          <div class="status"><span>9:41</span><span class="r"><svg viewBox="0 0 18 10" fill="#000"><rect x="0" y="6" width="3" height="4" rx="1"/><rect x="5" y="4" width="3" height="6" rx="1"/><rect x="10" y="2" width="3" height="8" rx="1"/><rect x="15" y="0" width="3" height="10" rx="1"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#000" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="2" fill="#000"/><rect x="24" y="4" width="2" height="4" rx="1" fill="#000" opacity=".4"/></svg></span></div>
+          <div class="site" id="site">
+            <div class="site-url">summitbarber.co</div>
+            <div class="site-hero"><small>EXAMPLE · AUSTIN, TX</small><b>Summit Barber Co.</b><span>Fades, beard trims and hot-towel shaves.</span><em>Book a cut</em></div>
+            <div class="site-rev"><span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><b>4.8</b> from Google reviews</div>
+            <div class="site-list">
+              <div><span>Classic cut</span><b>$30</b></div>
+              <div><span>Skin fade</span><b>$35</b></div>
+              <div><span>Beard trim</span><b>$15</b></div>
+            </div>
+            <div class="site-foot"><span>Open today · 9 AM – 7 PM</span><em>Call</em></div>
           </div>
         </div>
       </div>
       <div class="chip chip-3" id="c3">
-        <div class="lead-top"><b>New lead</b><span class="pill-g">Wants it today</span></div>
-        <div class="lead-row"><span>Name</span><em>Jessica R.</em></div>
-        <div class="lead-row"><span>Job</span><em>Leaking water heater</em></div>
-        <div class="lead-row" style="padding-bottom:12px"><span>Where</span><em>1408 Maple Dr</em></div>
+        <div class="lead-top"><b>Your new site</b><span class="pill-g">Ready</span></div>
+        <div class="lead-row"><span>Phone-friendly</span><em>Yes</em></div>
+        <div class="lead-row"><span>Book / call button</span><em>Every page</em></div>
+        <div class="lead-row" style="padding-bottom:12px"><span>Your reviews</span><em>Shown</em></div>
       </div>
-      <div class="chip chip-4" id="c4"><div class="ic"><svg><use href="#i-inbox"/></svg></div><div><b>Sent to your phone</b><small>Call back ready to quote</small></div></div>
-      <div class="stage-time"><b>Missed call → lead</b><span id="stageClock">00:00</span></div>
+      <div class="chip chip-4" id="c4"><div class="ic"><svg><use href="#i-globe"/></svg></div><div><b>Live on your domain</b><small>Same day you say yes</small></div></div>
+      <div class="stage-time"><b>Google listing → website</b><span id="stageClock">Day 1</span></div>
     </div>
 
     <form class="cta-inline rv" id="heroForm">
       <input type="email" name="email" placeholder="What's your work email?" aria-label="Work email" required>
-      <button class="btn btn-orange" type="submit">Start free trial</button>
+      <button class="btn btn-orange" type="submit">Get my free sample</button>
     </form>
     <div class="trust rv">
-      <span><svg><use href="#i-checkc"/></svg>Keep your number</span>
-      <span><svg><use href="#i-checkc"/></svg>Set up for you in 1 day</span>
-      <span><svg><use href="#i-checkc"/></svg>No card to start</span>
+      <span><svg><use href="#i-checkc"/></svg>See it before you pay</span>
+      <span><svg><use href="#i-checkc"/></svg>One-time price</span>
+      <span><svg><use href="#i-checkc"/></svg>No contract, no calls needed</span>
     </div>
   </div>
   <div class="trades rv">
-    <div class="trades-label">Built for the trades</div>
+    <div class="trades-label">Built for local businesses</div>
     <div class="track" id="track">
-      <span><svg><use href="#i-drop"/></svg>Plumbing</span><span><svg><use href="#i-snow"/></svg>HVAC</span><span><svg><use href="#i-home"/></svg>Roofing</span><span><svg><use href="#i-plug"/></svg>Electrical</span><span><svg><use href="#i-sparkle"/></svg>Cleaning</span><span><svg><use href="#i-leaf"/></svg>Landscaping</span><span><svg><use href="#i-bug"/></svg>Pest control</span><span><svg><use href="#i-hammer"/></svg>Handyman</span><span><svg><use href="#i-door"/></svg>Garage doors</span>
+      <span><svg><use href="#i-scissors"/></svg>Barbers</span><span><svg><use href="#i-sparkle"/></svg>Salons</span><span><svg><use href="#i-drop"/></svg>Pressure washing</span><span><svg><use href="#i-leaf"/></svg>Landscaping</span><span><svg><use href="#i-home"/></svg>Cleaning</span><span><svg><use href="#i-snow"/></svg>HVAC</span><span><svg><use href="#i-wrench"/></svg>Plumbing</span><span><svg><use href="#i-hammer"/></svg>Handyman</span><span><svg><use href="#i-bug"/></svg>Pest control</span>
     </div>
   </div>
 </header>
@@ -570,40 +586,39 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker rv">How it works</span>
-      <h2 class="rv">Voicemail loses jobs.<br>AfterRing keeps them.</h2>
-      <p class="sub rv">Most callers who hit voicemail don't leave a message. They just call the next company. Here's what happens instead.</p>
+      <h2 class="rv">No website loses customers.<br>A sample costs you nothing.</h2>
+      <p class="sub rv">When people can't find a real website, many pick the next shop that has one. Here's how we fix that without asking you to take a risk.</p>
     </div>
     <div class="how">
       <div class="hcard rv">
         <div class="vis v1"><div class="calls">
-          <div class="call-row"><span class="dot"><svg><use href="#i-missed"/></svg></span><div>Jessica R.<small>Missed call</small></div><time>2:14 PM</time></div>
-          <div class="call-row"><span class="dot"><svg><use href="#i-missed"/></svg></span><div>(737) 555-0188<small>Missed call</small></div><time>11:02 AM</time></div>
-          <div class="call-row"><span class="dot"><svg><use href="#i-missed"/></svg></span><div>Dan K.<small>Missed call</small></div><time>8:47 AM</time></div>
+          <div class="call-row"><span class="dot"><svg><use href="#i-pin"/></svg></span><div>Your Google listing<small>Name, reviews, photos, hours</small></div><time>Step 1</time></div>
+          <div class="call-row"><span class="dot"><svg><use href="#i-wrench"/></svg></span><div>Your services<small>What you do and what it costs</small></div><time>Step 1</time></div>
         </div></div>
-        <h3>You miss a call</h3>
-        <p>You're under a sink, on a ladder, or driving. It happens. Nothing changes on your end.</p>
+        <h3>Tell us who you are</h3>
+        <p>Fill in the short form. We start from what's already on your Google listing, so there's almost nothing to write.</p>
       </div>
       <div class="hcard rv">
         <div class="vis v2"><div class="bubs">
-          <div class="bub o">Hey! Sorry we missed you, this is Summit Plumbing. What can we help with?</div>
-          <span class="delivered">Delivered · 0:04</span>
-          <div class="bub i">Water heater is leaking 😩</div>
+          <div class="bub o">Here's the sample homepage for your shop. Take a look on your phone.</div>
+          <span class="delivered">Sent · within 1–2 days</span>
+          <div class="bub i">Looks great 🙌</div>
         </div></div>
-        <h3>We text back in seconds</h3>
-        <p>The caller gets a friendly text from your business, in your words, before they dial anyone else.</p>
+        <h3>We build a free sample</h3>
+        <p>You get a private link to a real homepage for your business. Look at it on your phone. Ask for changes.</p>
       </div>
       <div class="hcard rv">
         <div class="vis v3">
           <div class="leadcard">
-            <div class="lead-top"><b>New lead</b><span class="pill-g">Today</span></div>
-            <div class="lead-row"><span>Job</span><em>Water heater leak</em></div>
-            <div class="lead-row"><span>Where</span><em>Austin, TX</em></div>
-            <div class="lead-row" style="padding-bottom:12px"><span>Phone</span><em class="mono" style="font-size:.72rem">(512) 555-0143</em></div>
+            <div class="lead-top"><b>Go live</b><span class="pill-g">Same day</span></div>
+            <div class="lead-row"><span>Domain</span><em>yours</em></div>
+            <div class="lead-row"><span>Google listing</span><em>linked</em></div>
+            <div class="lead-row" style="padding-bottom:12px"><span>Price</span><em>one time</em></div>
           </div>
           <svg class="cursor" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z" fill="#0b1020" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
         </div>
-        <h3>You get the lead</h3>
-        <p>Name, job and address land on your phone. Call back when you're free, ready to quote.</p>
+        <h3>Like it? Make it live</h3>
+        <p>Pay once and we put it on your own domain and link it from your Google listing. Don't like it? You owe nothing.</p>
       </div>
     </div>
   </div>
@@ -611,101 +626,101 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
 
 <section class="sec" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><h2 class="rv">From missed call to<br>booked job, on autopilot.</h2></div>
+    <div class="sec-head"><h2 class="rv">From Google listing to<br>booked customer.</h2></div>
     <div class="flow rv">
       <div class="grain"></div>
       <div class="flow-top">
         <div class="flow-line"></div>
         <div class="fnode fbox">
-          <div class="row"><svg><use href="#i-missed"/></svg><div>Missed call<small>2:14 PM</small></div></div>
-          <div class="row"><svg><use href="#i-missed"/></svg><div>Missed call<small>6:52 PM</small></div></div>
-          <div class="row"><svg><use href="#i-missed"/></svg><div>Missed call<small>Sat 9:10 AM</small></div></div>
+          <div class="row"><svg><use href="#i-pin"/></svg><div>Found you on Maps<small>"barber near me"</small></div></div>
+          <div class="row"><svg><use href="#i-globe"/></svg><div>Opened your site<small>on their phone</small></div></div>
+          <div class="row"><svg><use href="#i-star"/></svg><div>Saw your reviews<small>4.8 stars</small></div></div>
         </div>
-        <div class="fnode pulse"><div class="core"><svg><use href="#i-msg"/></svg></div></div>
+        <div class="fnode pulse"><div class="core"><svg><use href="#i-globe"/></svg></div></div>
         <div class="fnode tilt">
-          <span><svg><use href="#i-user"/></svg>Name</span>
-          <span><svg><use href="#i-wrench"/></svg>What they need</span>
-          <span><svg><use href="#i-pin"/></svg>Where</span>
+          <span><svg><use href="#i-wrench"/></svg>Services</span>
+          <span><svg><use href="#i-cal"/></svg>Hours</span>
+          <span><svg><use href="#i-phone"/></svg>Book or call</span>
         </div>
-        <div class="fnode big-stat"><div class="ic"><svg><use href="#i-inbox"/></svg></div><div><b>3</b><small>New leads sent to you</small></div></div>
+        <div class="fnode big-stat"><div class="ic"><svg><use href="#i-inbox"/></svg></div><div><b>1 tap</b><small>From search to booking</small></div></div>
       </div>
       <div class="flow-cols">
-        <div><span class="num">I</span><b>Call missed</b></div>
-        <div><span class="num">II</span><b>Instant text</b></div>
-        <div><span class="num">III</span><b>Details captured</b></div>
-        <div><span class="num">IV</span><b>Lead delivered</b></div>
+        <div><span class="num">I</span><b>Search</b></div>
+        <div><span class="num">II</span><b>Your website</b></div>
+        <div><span class="num">III</span><b>Trust</b></div>
+        <div><span class="num">IV</span><b>Booking</b></div>
       </div>
     </div>
     <div class="points">
-      <div class="point rv"><svg><use href="#i-checkc"/></svg><p><b>Keep your number.</b> Works with the business line your customers already have. Nothing to reprint, nothing to change.</p></div>
-      <div class="point rv"><svg><use href="#i-checkc"/></svg><p><b>Sounds like you.</b> We write the messages with you, so texts read like your shop, not a robot.</p></div>
-      <div class="point rv"><svg><use href="#i-checkc"/></svg><p><b>Only missed calls.</b> It only texts people who called you and didn't get through. Replying STOP opts out instantly.</p></div>
-      <div class="point rv"><svg><use href="#i-checkc"/></svg><p><b>Done for you.</b> No app to learn and no calls required. Setup happens over email in about a day.</p></div>
+      <div class="point rv"><svg><use href="#i-checkc"/></svg><p><b>See it first.</b> You look at a real sample of your own site before paying anything.</p></div>
+      <div class="point rv"><svg><use href="#i-checkc"/></svg><p><b>Built for phones.</b> Most of your visitors are on a phone, so that's what we design for first.</p></div>
+      <div class="point rv"><svg><use href="#i-checkc"/></svg><p><b>Your reviews up front.</b> Your Google rating and best reviews do the selling for you.</p></div>
+      <div class="point rv"><svg><use href="#i-checkc"/></svg><p><b>Done for you.</b> No builder to learn and no calls required. Everything happens over email.</p></div>
     </div>
   </div>
 </section>
 
 <section class="sec" id="features" style="padding-top:40px">
   <div class="wrap">
-    <div class="sec-head"><span class="kicker rv">Features</span><h2 class="rv">Small tool. Built right.</h2></div>
+    <div class="sec-head"><span class="kicker rv">What you get</span><h2 class="rv">Small site. Built right.</h2></div>
     <div class="bento">
       <div class="b b-4 rv">
-        <h3>After-hours mode</h3>
-        <p>A different message for nights and weekends, so emergency calls still feel handled.</p>
+        <h3>Open or closed, it says so</h3>
+        <p>Your hours, location and a call button, right where customers look first.</p>
         <div class="hours" style="margin-top:28px">
-          <div class="hrow"><div>Business hours<small>Mon–Fri · 7 AM – 6 PM</small></div><span class="tog on"></span></div>
-          <div class="hrow"><div>After hours<small>Nights &amp; weekends</small></div><span class="tog" id="tog2"></span></div>
+          <div class="hrow"><div>Open today<small>Mon–Sat · 9 AM – 7 PM</small></div><span class="tog on"></span></div>
+          <div class="hrow"><div>Book online<small>Link or call button</small></div><span class="tog" id="tog2"></span></div>
         </div>
       </div>
       <div class="b b-8 rv">
-        <h3>Messages for your trade</h3>
-        <p>Start from a template written for your kind of work, then make it yours.</p>
+        <h3>Designed for your kind of business</h3>
+        <p>Start from a layout made for your trade, then we make it yours.</p>
         <div style="height:220px"></div>
         <div class="templates">
-          <div class="tpl"><span class="ti"><svg><use href="#i-drop"/></svg></span><div><b>Plumbing</b><small>"Leak, clog or water heater? Tell us what's up."</small></div></div>
-          <div class="tpl"><span class="ti"><svg><use href="#i-snow"/></svg></span><div><b>HVAC</b><small>"No heat or AC? Send your address and we'll get you on the list."</small></div></div>
-          <div class="tpl"><span class="ti"><svg><use href="#i-home"/></svg></span><div><b>Roofing</b><small>"Storm damage or a leak? A photo helps us quote faster."</small></div></div>
-          <div class="tpl"><span class="ti"><svg><use href="#i-sparkle"/></svg></span><div><b>Cleaning</b><small>"Home or office? How many rooms, and when works?"</small></div></div>
+          <div class="tpl"><span class="ti"><svg><use href="#i-scissors"/></svg></span><div><b>Barbers</b><small>"Fades, beard trims and walk-ins welcome."</small></div></div>
+          <div class="tpl"><span class="ti"><svg><use href="#i-sparkle"/></svg></span><div><b>Salons</b><small>"Color, cuts and nails. Book your chair."</small></div></div>
+          <div class="tpl"><span class="ti"><svg><use href="#i-drop"/></svg></span><div><b>Pressure washing</b><small>"Driveways, decks and siding. Free quote."</small></div></div>
+          <div class="tpl"><span class="ti"><svg><use href="#i-leaf"/></svg></span><div><b>Landscaping</b><small>"Weekly mowing and seasonal cleanups."</small></div></div>
         </div>
       </div>
       <div class="b b-7 rv">
-        <h3>Leads you can act on</h3>
-        <p>Every conversation is summed up and sent to you by text or email.</p>
+        <h3>Everything a customer checks</h3>
+        <p>The questions people ask before they call, answered on one clean page.</p>
         <div class="tip">
-          <div class="tip-h"><svg><use href="#i-inbox"/></svg>Lead summary · 2:16 PM</div>
+          <div class="tip-h"><svg><use href="#i-globe"/></svg>Your homepage</div>
           <div class="tip-b">
-            <div class="tip-r"><span>Caller</span>Jessica R.</div>
-            <div class="tip-r"><span>Job</span>Water heater leak</div>
-            <div class="tip-r"><span>Urgency</span><em style="font-style:normal">Today<i class="sq" style="background:#3b5bfd"></i></em></div>
-            <div class="tip-r"><span>Address</span>1408 Maple Dr</div>
+            <div class="tip-r"><span>Services</span>With prices if you want</div>
+            <div class="tip-r"><span>Reviews</span>From your Google listing</div>
+            <div class="tip-r"><span>Area</span><em style="font-style:normal">Map and service area<i class="sq" style="background:#3b5bfd"></i></em></div>
+            <div class="tip-r"><span>Contact</span>Call, text or book</div>
           </div>
         </div>
       </div>
       <div class="b b-5 rv">
-        <h3>Your number stays</h3>
-        <p>Customers keep calling the number on your truck. They just get a faster reply.</p>
+        <h3>Your own domain</h3>
+        <p>A real address for your business, linked from your Google listing.</p>
         <div class="number">
-          <div class="num-pill"><i></i>(512) 555-0100</div>
-          <div class="num-sub"><span>Cell</span><span>Landline</span><span>Google Business</span></div>
+          <div class="num-pill"><i></i>yourshop.com</div>
+          <div class="num-sub"><span>Google Maps</span><span>Facebook</span><span>Business cards</span></div>
         </div>
       </div>
       <div class="b b-5 rv" id="recapCard">
-        <h3>Monthly recap</h3>
-        <p>See how many calls got caught, every month.</p>
+        <h3>Fast on every phone</h3>
+        <p>Light pages that load quickly, even on a weak signal.</p>
         <div class="recap-wrap" style="margin-top:30px">
-          <div class="recap-head"><b id="recapNum">0</b><small>EXAMPLE MONTH</small></div>
+          <div class="recap-head"><b id="recapNum">0</b><small>EXAMPLE PAGE SCORE</small></div>
           <div class="recap" id="recap">
-            <div class="bar" data-h="38"><span>W1</span></div><div class="bar" data-h="55"><span>W2</span></div><div class="bar" data-h="44"><span>W3</span></div><div class="bar hl" data-h="80"><span>W4</span></div>
+            <div class="bar" data-h="38"><span>Old</span></div><div class="bar" data-h="55"><span>Builder</span></div><div class="bar" data-h="44"><span>Social</span></div><div class="bar hl" data-h="92"><span>New</span></div>
           </div>
         </div>
       </div>
       <div class="b b-7 dark rv">
-        <h3>Respectful by default</h3>
-        <p>One text per missed call, from your business name. Anyone can reply STOP, and we honor it right away.</p>
+        <h3>Honest by default</h3>
+        <p>No fake reviews, no made-up claims. Your site shows what's true about your business, in your words.</p>
         <div style="margin-top:auto;padding-top:24px;display:flex;flex-direction:column;gap:8px">
-          <div class="bub o" style="max-width:330px">Hey! Sorry we missed you, this is Summit Plumbing. Reply STOP to opt out.</div>
-          <div class="bub" style="background:#1a2133;color:#fff;border-bottom-left-radius:5px;align-self:flex-start">STOP</div>
-          <span class="mono" style="font-size:.72rem;color:#7d8597">✓ Opted out · no more messages</span>
+          <div class="bub o" style="max-width:330px">Can you change the photo at the top to our new storefront?</div>
+          <div class="bub" style="background:#1a2133;color:#fff;border-bottom-left-radius:5px;align-self:flex-start">Done ✓</div>
+          <span class="mono" style="font-size:.72rem;color:#7d8597">Changes by email, usually the same day</span>
         </div>
       </div>
     </div>
@@ -716,58 +731,25 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker rv">Calculator</span>
-      <h2 class="rv">What are missed calls<br>costing you?</h2>
+      <h2 class="rv">What could a website<br>bring you?</h2>
       <p class="sub rv">Move the sliders to match your business. It's just between you and the math.</p>
     </div>
     <div class="calc rv">
       <div class="calc-l">
-        <div class="field"><div class="field-top"><label for="calls">Missed calls per week</label><output id="oCalls">8</output></div><input type="range" id="calls" min="1" max="40" value="8"></div>
-        <div class="field"><div class="field-top"><label for="value">Average job value</label><output id="oValue">$350</output></div><input type="range" id="value" min="100" max="5000" step="50" value="350"></div>
-        <div class="field"><div class="field-top"><label for="rate">Callers who'd book with a fast reply</label><output id="oRate">30%</output></div><input type="range" id="rate" min="5" max="80" value="30"></div>
+        <div class="field"><div class="field-top"><label for="calls">People who find you on Google each week</label><output id="oCalls">25</output></div><input type="range" id="calls" min="5" max="200" value="25"></div>
+        <div class="field"><div class="field-top"><label for="value">Average sale</label><output id="oValue">$60</output></div><input type="range" id="value" min="20" max="2000" step="10" value="60"></div>
+        <div class="field"><div class="field-top"><label for="rate">Extra who'd book with a good website</label><output id="oRate">5%</output></div><input type="range" id="rate" min="1" max="30" value="5"></div>
       </div>
       <div class="calc-r">
         <div class="grain"></div>
-        <small>Left on the table each year</small>
-        <div class="calc-big" id="yearly">$43,680</div>
-        <div class="per">That's about <span id="monthly">$3,640</span> a month.</div>
+        <small>Extra sales each year</small>
+        <div class="calc-big" id="yearly">$3,900</div>
+        <div class="per">That's about <span id="monthly">$325</span> a month.</div>
         <div class="calc-rows">
-          <div class="calc-row"><span>Extra jobs per month</span><b id="jobs">10.4</b></div>
-          <div class="calc-row"><span>Jobs to pay for AfterRing</span><b id="cover">1</b></div>
+          <div class="calc-row"><span>Extra customers per month</span><b id="jobs">5.4</b></div>
+          <div class="calc-row"><span>Customers to pay for the site</span><b id="cover">7</b></div>
         </div>
         <p class="calc-note">An estimate from your inputs, not a promise of results.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec orbit-box" style="padding-top:40px;padding-bottom:60px">
-  <div class="wrap">
-    <div class="sec-head" style="margin-bottom:10px">
-      <h2 class="rv">One missed call can be<br>a whole job.</h2>
-      <p class="sub rv">Every trade, every city, every time the phone rings when you can't pick up.</p>
-    </div>
-    <div class="orbit rv">
-      <div class="orbit-glow"></div>
-      <svg class="paths" viewBox="0 0 860 600" preserveAspectRatio="none" fill="none">
-        <path d="M180 200 C 300 240, 360 260, 430 300" stroke="#6d7dff" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/>
-        <path d="M680 410 C 580 400, 500 350, 430 300" stroke="#6d7dff" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/>
-        <path d="M300 420 C 340 380, 380 340, 430 300" stroke="#6d7dff" stroke-width="1.5" opacity=".5"/>
-      </svg>
-      <div class="onode" style="left:21%;top:33%"><svg style="color:#2f7bff"><use href="#i-drop"/></svg></div>
-      <div class="onode" style="left:35%;top:70%;animation-delay:-2s"><svg style="color:#3b5bfd"><use href="#i-snow"/></svg></div>
-      <div class="onode" style="left:79%;top:68%;animation-delay:-4s"><svg style="color:#16a34a"><use href="#i-home"/></svg></div>
-      <div class="onode sm" style="left:72%;top:22%;animation-delay:-1s"><svg style="color:#8b5cf6"><use href="#i-sparkle"/></svg></div>
-      <div class="onode sm" style="left:12%;top:62%;animation-delay:-3s"><svg style="color:#a16207"><use href="#i-leaf"/></svg></div>
-      <div class="onode sm" style="left:61%;top:86%;animation-delay:-5s"><svg style="color:#ef4444"><use href="#i-plug"/></svg></div>
-      <div class="otag" style="left:72%;top:37%"><span class="a">MT</span><div>Mike T.<small>AC not cooling</small></div></div>
-      <div class="otag faded" style="left:22%;top:81%"><span class="a">SL</span><div>Sara L.<small>Gutter repair</small></div></div>
-      <div class="otag faded" style="left:46%;top:13%"><span class="a">DK</span><div>Dan K.<small>Panel upgrade</small></div></div>
-      <div class="omoney" style="left:31%;top:24%">~$350 job</div>
-      <div class="omoney" style="left:87%;top:52%">~$1,200 job</div>
-      <div class="omoney" style="left:47%;top:91%">~$180 job</div>
-      <div class="ocenter">
-        <div class="obubble">"Can someone come today?" 🙏</div>
-        <div class="ologo"><svg><use href="#i-logo"/></svg></div>
       </div>
     </div>
   </div>
@@ -777,34 +759,35 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker rv">Pricing</span>
-      <h2 class="rv">One simple plan.</h2>
-      <p class="sub rv">Try it on your real calls for 3 days. Keep it only if it's worth it.</p>
+      <h2 class="rv">One simple price.</h2>
+      <p class="sub rv">See your sample first. Pay only if you want it live.</p>
     </div>
     <div class="pricing">
       <div class="plan rv">
-        <div class="plan-h"><h3>Free trial</h3></div>
-        <p class="desc">See it work before you pay anything.</p>
-        <div class="price"><b>$0</b><span>for 3 days</span></div>
+        <div class="plan-h"><h3>Free sample</h3></div>
+        <p class="desc">A real homepage for your business, before you pay anything.</p>
+        <div class="price"><b>$0</b><span>no card needed</span></div>
         <ul>
-          <li><svg><use href="#i-check"/></svg>Full setup, done for you</li>
-          <li><svg><use href="#i-check"/></svg>Instant text-back on every missed call</li>
-          <li><svg><use href="#i-check"/></svg>Leads sent to your phone or email</li>
-          <li><svg><use href="#i-check"/></svg>No card needed to start</li>
+          <li><svg><use href="#i-check"/></svg>Built from your Google listing</li>
+          <li><svg><use href="#i-check"/></svg>Private link to view on your phone</li>
+          <li><svg><use href="#i-check"/></svg>One round of changes</li>
+          <li><svg><use href="#i-check"/></svg>Yours to keep looking at, no pressure</li>
         </ul>
-        <a href="#start" class="btn btn-gray btn-lg">Start free trial</a>
+        <a href="#start" class="btn btn-gray btn-lg">Get my free sample</a>
       </div>
       <div class="plan pro rv">
-        <div class="plan-h"><h3>AfterRing Pro</h3><span class="tag">Most popular</span></div>
-        <p class="desc">Everything, running every day.</p>
-        <div class="price"><b>$149<sup>.99</sup></b><span>/ month</span></div>
+        <div class="plan-h"><h3>Your website</h3><span class="tag">One time</span></div>
+        <p class="desc">Your site, live on your own domain.</p>
+        <div class="price"><b>$<span id="priceNum">399</span></b><span>one time</span></div>
         <ul>
-          <li><svg><use href="#i-check"/></svg>Everything in the free trial</li>
-          <li><svg><use href="#i-check"/></svg>Business-hours &amp; after-hours messages</li>
-          <li><svg><use href="#i-check"/></svg>Monthly missed-call recap</li>
-          <li><svg><use href="#i-check"/></svg>Message changes anytime, by email</li>
-          <li><svg><use href="#i-check"/></svg>Month to month, cancel anytime</li>
+          <li><svg><use href="#i-check"/></svg>Everything in the sample</li>
+          <li><svg><use href="#i-check"/></svg>Services, hours, map and reviews</li>
+          <li><svg><use href="#i-check"/></svg>Call and booking buttons on every page</li>
+          <li><svg><use href="#i-check"/></svg>Set up on your domain and Google listing</li>
+          <li><svg><use href="#i-check"/></svg>Free small changes for 30 days</li>
         </ul>
         <a href="#start" class="btn btn-orange btn-lg">Get started <svg><use href="#i-arrow"/></svg></a>
+        <p class="desc" style="margin-top:14px;font-size:.8rem">Optional: hosting and edits for $<span id="careNum">39</span>/month. No contract.</p>
       </div>
     </div>
   </div>
@@ -818,12 +801,12 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
       <p class="rv">Something else on your mind? Email <a href="mailto:samy@afterringhq.com">samy@afterringhq.com</a> and you'll hear back the same day.</p>
     </div>
     <div>
-      <div class="qa rv"><button aria-expanded="false">Do I need to change my phone number?<span class="pm"></span></button><div class="ans"><div><p>No. AfterRing works with the number your customers already call. We connect it during setup and you keep answering calls exactly like you do now.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">What do I have to do to get set up?<span class="pm"></span></button><div class="ans"><div><p>Fill in the short form and answer a few questions by email: your business name, hours, and how you want the texts to sound. We handle the rest, usually within one business day. No calls or meetings needed.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">Will it text people who aren't customers?<span class="pm"></span></button><div class="ans"><div><p>It only replies to people who called you and didn't get through. Anyone can reply STOP to stop receiving texts, and we honor it right away.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">Where do the leads go?<span class="pm"></span></button><div class="ans"><div><p>Wherever you'll actually see them: a text to your cell, an email, or both. You'll get the caller's name, number, what they need and where they are.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">Is there a contract?<span class="pm"></span></button><div class="ans"><div><p>No. It's month to month. Cancel anytime with one email and you won't be billed again.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">I already answer most of my calls. Is it worth it?<span class="pm"></span></button><div class="ans"><div><p>Then AfterRing just covers the gaps: on a roof, in a crawlspace, driving, after 6 PM. The free trial shows you exactly how many calls slip through, so you can decide with real numbers.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Is the sample really free?<span class="pm"></span></button><div class="ans"><div><p>Yes. We build a real homepage for your business and send you a private link. If you don't want it, you don't pay and that's the end of it.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">What do I have to do?<span class="pm"></span></button><div class="ans"><div><p>Fill in the short form. We use your Google listing for the basics, then ask a few quick questions by email: your services, any photos you like, and how you want customers to contact you. No calls or meetings needed.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">How long does it take?<span class="pm"></span></button><div class="ans"><div><p>The sample usually arrives within 1–2 days. Once you say yes, the site goes live on your domain the same day or the next.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Do I need a domain?<span class="pm"></span></button><div class="ans"><div><p>If you have one, we use it. If not, we help you pick one; it usually costs about $10–20 a year, paid to the domain company, and it stays in your name.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Is there a monthly fee?<span class="pm"></span></button><div class="ans"><div><p>The website is a one-time price. Hosting and edits are optional at $39/month, month to month, cancel anytime. You can also host it yourself and we'll hand everything over.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">I already have a website. Can you help?<span class="pm"></span></button><div class="ans"><div><p>Yes. If yours is old, slow or hard to use on a phone, we'll build a sample of a new one so you can compare them side by side.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -832,25 +815,26 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
   <div class="wrap">
     <div class="final rv">
       <div class="grain"></div>
-      <h2>Catch your next<br>missed call, free.</h2>
-      <p class="sub">Tell us about your business. We'll set everything up and email you within one business day. No sales calls.</p>
+      <h2>See your new website<br>before you pay.</h2>
+      <p class="sub">Tell us about your business. We'll build your free sample and email you a private link within 1–2 days. No sales calls.</p>
       <form id="form">
         <input name="name" placeholder="Your name" required aria-label="Your name">
         <input name="business" placeholder="Business name" required aria-label="Business name">
         <input class="full" type="email" name="email" placeholder="Work email" required aria-label="Work email">
-        <select name="trade" required aria-label="Trade">
-          <option value="">Your trade</option><option>Plumbing</option><option>HVAC</option><option>Roofing</option><option>Electrical</option><option>Cleaning</option><option>Landscaping</option><option>Pest control</option><option>Other</option>
+        <select name="trade" required aria-label="Type of business">
+          <option value="">Type of business</option><option>Barber</option><option>Salon</option><option>Pressure washing</option><option>Landscaping</option><option>Cleaning</option><option>HVAC</option><option>Plumbing</option><option>Other</option>
         </select>
         <input name="city" placeholder="City, State" aria-label="City and state">
+        <input class="full" name="website" placeholder="Current website or Google Maps link (optional)" aria-label="Current website or Google Maps link">
         <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-        <button class="btn btn-dark full" type="submit" id="formBtn">Start my free trial <svg><use href="#i-arrow"/></svg></button>
+        <button class="btn btn-dark full" type="submit" id="formBtn">Get my free sample <svg><use href="#i-arrow"/></svg></button>
         <p class="form-err full" id="formErr" role="alert"></p>
-        <div class="ok" id="ok" role="status"><svg><use href="#i-checkc"/></svg><b>You're in.</b><p>Thanks! We got your details and will email you within one business day to set up your 3-day trial.</p></div>
+        <div class="ok" id="ok" role="status"><svg><use href="#i-checkc"/></svg><b>You're in.</b><p>Thanks! We got your details and will email you a private link to your free sample within 1–2 days.</p></div>
       </form>
       <p class="note">No card required · We never share your info</p>
       <div class="final-bar">
-        <div class="chip"><div class="ic" style="background:#ff3b30"><svg><use href="#i-missed"/></svg></div><div><b>Missed call</b><small>2:14 PM</small></div></div>
-        <div class="chip"><div class="ic" style="background:#22c55e"><svg><use href="#i-check"/></svg></div><div><b>Texted back</b><small class="mono">0:04</small></div></div>
+        <div class="chip"><div class="ic" style="background:#0a84ff"><svg><use href="#i-pin"/></svg></div><div><b>Google listing</b><small>no website</small></div></div>
+        <div class="chip"><div class="ic" style="background:#22c55e"><svg><use href="#i-check"/></svg></div><div><b>Sample sent</b><small class="mono">Day 1</small></div></div>
       </div>
     </div>
   </div>
@@ -861,21 +845,21 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
     <div class="foot">
       <div>
         <a href="#" class="logo"><span class="logo-mark"><svg><use href="#i-logo"/></svg></span>AfterRing</a>
-        <p>Instant text-back for every missed call. Built for home-service businesses.</p>
+        <p>Websites for local businesses. See yours before you pay.</p>
       </div>
-      <div><h4>Product</h4><ul><li><a href="#how">How it works</a></li><li><a href="#features">Features</a></li><li><a href="#calculator">Calculator</a></li><li><a href="#pricing">Pricing</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="mailto:samy@afterringhq.com">Contact</a></li><li><a href="#start">Start free trial</a></li></ul></div>
-      <div><h4>Legal</h4><ul><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li><li><a href="#">SMS policy</a></li></ul></div>
+      <div><h4>Product</h4><ul><li><a href="#how">How it works</a></li><li><a href="#features">What you get</a></li><li><a href="#calculator">Calculator</a></li><li><a href="#pricing">Pricing</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="mailto:samy@afterringhq.com">Contact</a></li><li><a href="#start">Get a free sample</a></li></ul></div>
     </div>
-    <div class="legal"><span>© <span id="yr"></span> AfterRing HQ</span><span>[Business address goes here]</span></div>
+    <div class="legal"><span>© <span id="yr"></span> AfterRing HQ</span><span><a href="mailto:samy@afterringhq.com">samy@afterringhq.com</a></span></div>
     <div class="wordmark" aria-hidden="true">AfterRing</div>
   </div>
 </footer>
 
 <script>
-const CONFIG = { email: 'samy@afterringhq.com', monthlyPrice: 149.99 };
+const CONFIG = { email: 'samy@afterringhq.com', price: 399, care: 39 };
 const $ = id => document.getElementById(id);
 $('yr').textContent = new Date().getFullYear();
+$('priceNum').textContent = CONFIG.price; $('careNum').textContent = CONFIG.care;
 
 const root = document.documentElement;
 $('themeBtn').addEventListener('click', () => {
@@ -899,35 +883,23 @@ document.querySelectorAll('.rv').forEach(el => {
   io.observe(el);
 });
 
-// hero demo loop
-const call = $('call'), callStatus = $('callStatus'), typing = $('typing');
-const msgs = [...document.querySelectorAll('.chat .msg')];
-const chips = ['c1','c2','c3','c4'].map($);
-let timers = [], clockT;
+// hero demo loop: listing found -> sample built -> site appears -> live
+const chips = ['c1','c2','c3','c4'].map($), site = $('site');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let timers = [];
 const at = (ms, fn) => timers.push(setTimeout(fn, ms));
 function demo(){
-  timers.forEach(clearTimeout); timers = []; clearInterval(clockT);
-  msgs.forEach(m => m.classList.remove('show')); chips.forEach(c => c.classList.remove('show'));
-  typing.classList.remove('show'); call.classList.remove('hide');
-  callStatus.textContent = 'mobile'; callStatus.classList.remove('missed');
-  const t0 = Date.now();
-  clockT = setInterval(() => { const s = Math.floor((Date.now()-t0)/1000); $('stageClock').textContent = '00:' + String(s).padStart(2,'0'); }, 250);
-  at(2200, () => { callStatus.textContent = 'Missed call'; callStatus.classList.add('missed'); chips[0].classList.add('show'); });
-  at(3000, () => call.classList.add('hide'));
-  const base = 3300;
-  msgs.forEach(m => {
-    const d = +m.dataset.d;
-    if (m.classList.contains('in')) {
-      at(base + d - 1100, () => typing.classList.add('show'));
-      at(base + d, () => { typing.classList.remove('show'); m.classList.add('show'); });
-    } else at(base + d, () => m.classList.add('show'));
-  });
-  at(base + 1100, () => chips[1].classList.add('show'));
-  at(base + 6000, () => chips[2].classList.add('show'));
-  at(base + 6700, () => { chips[3].classList.add('show'); clearInterval(clockT); });
-  at(base + 11500, demo);
+  timers.forEach(clearTimeout); timers = [];
+  chips.forEach(c => c.classList.remove('show')); site.classList.remove('show');
+  $('stageClock').textContent = 'Day 1';
+  at(600, () => chips[0].classList.add('show'));
+  at(1800, () => chips[1].classList.add('show'));
+  at(2600, () => site.classList.add('show'));
+  at(4200, () => chips[2].classList.add('show'));
+  at(5600, () => { chips[3].classList.add('show'); $('stageClock').textContent = 'Day 2'; });
+  at(11000, demo);
 }
-demo();
+if (reduce) { chips.forEach(c => c.classList.add('show')); site.classList.add('show'); } else demo();
 
 setInterval(() => $('tog2').classList.toggle('on'), 2400);
 
@@ -935,7 +907,7 @@ let recapDone = false;
 function runRecap(){
   if (recapDone) return; recapDone = true;
   document.querySelectorAll('#recap .bar').forEach((b,i) => setTimeout(() => b.style.height = b.dataset.h + '%', 200 + i*120));
-  let n = 0; const t = setInterval(() => { $('recapNum').textContent = ++n; if (n >= 31) clearInterval(t); }, 30);
+  let n = 0; const t = setInterval(() => { $('recapNum').textContent = ++n; if (n >= 92) clearInterval(t); }, 12);
 }
 
 const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
@@ -947,7 +919,7 @@ function calc(){
   const jobs = c * 52 / 12 * r, mo = jobs * v;
   $('yearly').textContent = fmt(mo * 12); $('monthly').textContent = fmt(mo);
   $('jobs').textContent = jobs.toFixed(1);
-  $('cover').textContent = Math.max(1, Math.ceil(CONFIG.monthlyPrice / v));
+  $('cover').textContent = Math.max(1, Math.ceil(CONFIG.price / v));
 }
 ['calls','value','rate'].forEach(id => $(id).addEventListener('input', calc)); calc();
 
@@ -957,7 +929,7 @@ document.querySelectorAll('.qa button').forEach(b => b.addEventListener('click',
   if (open) { qa.classList.add('open'); b.setAttribute('aria-expanded','true'); }
 }));
 
-// hero email -> prefill the signup form
+// hero email -> prefill the form
 $('heroForm').addEventListener('submit', e => {
   e.preventDefault();
   $('form').email.value = e.target.email.value;
@@ -965,7 +937,7 @@ $('heroForm').addEventListener('submit', e => {
   setTimeout(() => $('form').name.focus({preventScroll:true}), 700);
 });
 
-// signup -> FormSubmit (emails each signup to CONFIG.email)
+// form -> FormSubmit (emails each request to CONFIG.email)
 $('form').addEventListener('submit', async e => {
   e.preventDefault();
   const f = e.target, btn = $('formBtn'), err = $('formErr');
@@ -978,10 +950,10 @@ $('form').addEventListener('submit', async e => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
-        _subject: `New AfterRing trial signup: ${d.business}`,
+        _subject: `Free website sample request: ${d.business}`,
         _template: 'table',
         _replyto: d.email,
-        Name: d.name, Business: d.business, Email: d.email, Trade: d.trade, City: d.city || '-',
+        Name: d.name, Business: d.business, Email: d.email, Type: d.trade, City: d.city || '-', Website: d.website || '-',
         Page: location.href
       })
     });
@@ -990,8 +962,8 @@ $('form').addEventListener('submit', async e => {
     [...f.children].forEach(c => { if (c.id !== 'ok') c.style.display = 'none'; });
     $('ok').style.display = 'block';
   } catch (_) {
-    btn.disabled = false; btn.style.opacity = 1; btn.firstChild.textContent = 'Start my free trial ';
-    err.innerHTML = `Something went wrong. Please email us at <a href="mailto:${CONFIG.email}?subject=${encodeURIComponent('Free trial: ' + (d.business||''))}">${CONFIG.email}</a> instead.`;
+    btn.disabled = false; btn.style.opacity = 1; btn.firstChild.textContent = 'Get my free sample ';
+    err.innerHTML = `Something went wrong. Please email us at <a href="mailto:${CONFIG.email}?subject=${encodeURIComponent('Free website sample: ' + (d.business||''))}">${CONFIG.email}</a> instead.`;
   }
 });
 </script>

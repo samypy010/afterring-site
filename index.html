@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#f7f8fa">
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var t=localStorage.getItem("ar-theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t})()</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%233b5bfd'/%3E%3Cpath d='M11 9c-1.2 0-2 .9-2 2 0 6.6 5.4 12 12 12 1.1 0 2-.8 2-2v-2.4l-3.6-1.4-1.6 1.8c-2-1-3.6-2.6-4.6-4.6l1.8-1.6L13.6 9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%233b5bfd'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='8' width='18' height='16' rx='3'/%3E%3Cpath d='M7 13h18M12 18.5l2.5 2.5 5-5'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -457,6 +457,63 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
 
 .rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rv.in{opacity:1;transform:none}
+
+/* ---------- motion & polish ---------- */
+.price b em{font-style:normal;font-size:inherit;color:inherit;letter-spacing:inherit;font-variant-numeric:tabular-nums}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:100;background:linear-gradient(90deg,var(--orange),var(--amber));transform-origin:0 50%;transform:scaleX(var(--p,0));pointer-events:none}
+/* headline: words rise in one after another */
+h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px);animation:wordIn .8s var(--ease) forwards;animation-delay:calc(var(--i) * 70ms + 120ms)}
+@keyframes wordIn{to{opacity:1;transform:none;filter:none}}
+/* cards light up under the pointer */
+.glow{position:relative;isolation:isolate}
+.glow::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .35s var(--ease);
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(59,91,253,.12),transparent 60%)}
+.glow:hover::after{opacity:1}
+.b,.hcard,.plan{transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+@media (hover:hover){.b:hover,.hcard:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(30,40,120,.35)}.plan:hover{transform:translateY(-4px)}}
+/* buttons: a light sweep and a tiny pull toward the cursor */
+.btn-orange,.btn-dark{position:relative;overflow:hidden}
+.btn-orange::after,.btn-dark::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .7s var(--ease)}
+.btn-orange:hover::after,.btn-dark:hover::after{left:130%}
+.btn{transition:background .2s,transform .25s var(--ease),box-shadow .25s}
+.btn svg{transition:transform .25s var(--ease)}.btn:hover svg{transform:translateX(3px)}
+/* hero phone: tilts with the pointer, the sample site builds itself piece by piece */
+.stage{perspective:1400px}
+.phone{transition:transform .6s var(--ease);transform:translateX(-50%) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.stage .chip{translate:var(--cx,0) var(--cy,0);transition-property:opacity,transform,translate;transition-duration:.5s,.5s,.6s}
+.site>*{opacity:0;transform:translateY(12px) scale(.98);transition:opacity .5s var(--ease),transform .6s var(--ease)}
+.site.show>*{opacity:1;transform:none}
+.site.show>*:nth-child(2){transition-delay:.12s}.site.show>*:nth-child(3){transition-delay:.3s}.site.show>*:nth-child(4){transition-delay:.45s}.site.show>*:nth-child(5){transition-delay:.6s}
+.site-hero em{animation:ctaPulse 2.4s var(--ease) 1.6s infinite}
+@keyframes ctaPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,106,26,.5)}60%{box-shadow:0 0 0 10px rgba(255,106,26,0)}}
+/* before / after */
+.ba{position:relative;max-width:980px;margin:0 auto;height:520px;border-radius:24px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 40px 80px -40px rgba(30,40,120,.45);user-select:none;touch-action:pan-y}
+.ba-pane{position:absolute;inset:0}
+.ba-after{clip-path:inset(0 0 0 var(--pos));background:#fff;color:#0b1020;font-family:inherit;display:flex;flex-direction:column}
+.ba-before{background:#d9d9d0;color:#000;font-family:"Times New Roman",Times,serif}
+.old-bar{background:#000080;color:#ff0;font-weight:bold;font-size:15px;padding:6px 12px;white-space:nowrap;overflow:hidden}
+.old-body{padding:18px 26px;font-size:15px;line-height:1.35;max-width:560px}
+.old-nav{color:#00e;font-size:13px;margin-bottom:12px}.old-body h4{font-size:30px;color:#800000;margin:6px 0 8px;font-family:"Comic Sans MS","Comic Sans",cursive}
+.old-img{width:240px;height:120px;border:2px inset #999;display:grid;place-items:center;color:#777;margin:12px 0;background:#eee;font-size:13px}
+.old-small{font-size:11px;color:#333;margin-top:8px}.old-counter{margin-top:14px;display:inline-block;background:#000;color:#0f0;font-family:monospace;padding:2px 6px;font-size:12px}
+.new-nav{display:flex;align-items:center;gap:22px;padding:18px 28px;font-size:14px;color:#4b5263;border-bottom:1px solid #eef0f4}.new-nav b{color:#0b1020;font-size:16px;margin-right:auto;letter-spacing:-.02em}
+.new-nav em,.new-cta em{font-style:normal;background:#ff6a1a;color:#fff;font-weight:600;padding:9px 16px;border-radius:999px;font-size:13px}
+.new-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;padding:34px 28px 22px;align-items:center}
+.new-hero small{font-size:11px;letter-spacing:.1em;color:#6b7280}.new-hero h4{font-size:38px;line-height:1.05;letter-spacing:-.04em;margin:10px 0}.new-hero p{color:#4b5263;font-size:15px;max-width:420px}
+.new-cta{display:flex;align-items:center;gap:16px;margin-top:18px;font-size:14px;font-weight:500}
+.new-rev{background:#f5f7ff;border-radius:18px;padding:20px}.new-rev .stars{color:#f5a623;letter-spacing:2px}.new-rev b{font-size:28px;margin:0 8px;letter-spacing:-.03em}.new-rev small{color:#6b7280}.new-rev p{margin-top:10px;font-size:14px;color:#2a3142}
+.new-grid{flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 28px 28px}
+.new-grid i{border-radius:14px;background:linear-gradient(135deg,#c9ccd3,#8e939e)}.new-grid i:nth-child(2){background:linear-gradient(135deg,#d8d2c6,#9a8f7d)}.new-grid i:nth-child(3){background:linear-gradient(135deg,#bfc6cf,#6f7a86)}.new-grid i:nth-child(4){background:linear-gradient(135deg,#d3cfc8,#8a837a)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(11,16,32,.15);pointer-events:none}
+.ba-line span{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;color:var(--orange);display:grid;place-items:center;box-shadow:0 8px 24px -6px rgba(11,16,32,.4);transition:transform .25s var(--ease)}
+.ba-line span svg{width:20px;height:20px}.ba:hover .ba-line span{transform:scale(1.08)}
+.ba-tag{position:absolute;bottom:16px;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(11,16,32,.72);color:#fff;pointer-events:none}
+.ba-tag.l{left:16px}.ba-tag.r{right:16px;background:var(--orange)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba input:focus-visible~.ba-line span,.ba:has(input:focus-visible) .ba-line span{outline:3px solid var(--orange);outline-offset:3px}
+@media(max-width:760px){.ba{height:560px}.new-hero{grid-template-columns:1fr;padding:22px 18px}.new-hero h4{font-size:28px}.new-nav span{display:none}.new-grid{grid-template-columns:repeat(2,1fr);padding:0 18px 18px}.old-body{padding:14px}.old-img{width:180px}}
+@media(prefers-reduced-motion:reduce){h1 .w{opacity:1;transform:none;filter:none}.site>*{opacity:1;transform:none}.phone{transform:translateX(-50%)}.progress{display:none}}
+
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* sample website mock inside the hero phone */
@@ -497,13 +554,14 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
   <symbol id="i-bug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="8" height="14" rx="4"/><path d="M19 7l-3 2M5 7l3 2M19 19l-3-2M5 19l3-2M20 13h-4M4 13h4M10 4l1 2M14 4l-1 2"/></symbol>
   <symbol id="i-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.4 8.4a2.1 2.1 0 1 1-3-3L12 9"/><path d="M17.6 15 22 10.6M20.9 11.7 12.3 3.1a2 2 0 0 0-1.4-.6H8l4 4v2.6l3.4 3.4h2.6l2.9 2.9"/></symbol>
   <symbol id="i-door" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V4h14v17M5 9h14M5 14h14"/></symbol>
-  <symbol id="i-logo" viewBox="0 0 24 24" fill="#fff"><path d="M6 3C4.8 3 4 3.9 4 5c0 8.3 6.7 15 15 15 1.1 0 2-.8 2-2v-3l-4.5-1.8-2 2.2c-2.5-1.3-4.6-3.4-5.9-5.9l2.2-2L9 3z"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="3"/><path d="M3 9.5h18"/><path d="M8 14.5l2 2 4-4"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
   <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
 </svg>
 
+<div class="progress" id="prog" aria-hidden="true"></div>
 <div class="announce">
   <div class="wrap"><span>For local contractors</span><i></i><a href="#start">Get a free sample homepage →</a></div>
   <button aria-label="Dismiss" onclick="this.parentElement.remove()">×</button>
@@ -514,7 +572,7 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
     <div class="nav-l">
       <a href="#" class="logo" aria-label="AfterRing home"><span class="logo-mark"><svg><use href="#i-logo"/></svg></span>AfterRing</a>
       <div class="nav-links">
-        <a href="#how">How it works</a><a href="#features">What you get</a><a href="#calculator">Calculator</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+        <a href="#how">How it works</a><a href="#before-after">Before &amp; after</a><a href="#features">What you get</a><a href="#calculator">Calculator</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
       </div>
     </div>
     <div class="nav-r">
@@ -624,6 +682,42 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
   </div>
 </section>
 
+
+<section class="sec ba-sec" id="before-after" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker rv">Before &amp; after</span>
+      <h2 class="rv">Same business.<br>A site that wins the job.</h2>
+      <p class="sub rv">Drag the handle. This is the kind of change a homeowner sees in the first three seconds.</p>
+    </div>
+    <div class="ba rv" id="ba" style="--pos:50%">
+      <div class="ba-pane ba-before" aria-hidden="true">
+        <div class="old-bar">Welcome to the website of SMITH CONCRETE LLC !!!</div>
+        <div class="old-body">
+          <div class="old-nav"><u>Home</u> | <u>About Us</u> | <u>Services</u> | <u>Contact</u> | <u>Links</u></div>
+          <h4>Smith Concrete</h4>
+          <p>We do all types of concrete work. Driveways, sidewalks, patios, and more. Call for a estimate. Licensed and insured. Serving the area since 1998.</p>
+          <div class="old-img">[ image ]</div>
+          <p class="old-small">Please call 865-555-0142 Monday - Friday 8am - 5pm. Leave a message.</p>
+          <p class="old-small">&copy; 2016 Smith Concrete LLC. All rights reserved. Site under construction.</p>
+          <div class="old-counter">Visitors: 004213</div>
+        </div>
+      </div>
+      <div class="ba-pane ba-after" aria-hidden="true">
+        <div class="new-nav"><b>Smith Concrete</b><span>Work</span><span>Reviews</span><em>Get a free quote</em></div>
+        <div class="new-hero">
+          <div><small>KNOXVILLE, TN · SINCE 1998</small><h4>Driveways and patios built to last.</h4><p>Stamped, stained and plain concrete. Free on-site estimates within 48 hours.</p>
+            <div class="new-cta"><em>Get a free quote</em><span>☎ (865) 555-0142</span></div></div>
+          <div class="new-rev"><span class="stars">★★★★★</span><b>4.9</b><small>64 Google reviews</small><p>"Showed up on time, finished in two days, driveway looks perfect."</p></div>
+        </div>
+        <div class="new-grid"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="ba-line"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+      <span class="ba-tag l">Before</span><span class="ba-tag r">After</span>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare the old website with the new one">
+    </div>
+  </div>
+</section>
 <section class="sec" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><h2 class="rv">From Google listing to<br>booked customer.</h2></div>
@@ -738,11 +832,11 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
       <div class="calc-l">
         <div class="field"><div class="field-top"><label for="calls">People who find you on Google each week</label><output id="oCalls">20</output></div><input type="range" id="calls" min="5" max="200" value="20"></div>
         <div class="field"><div class="field-top"><label for="value">Average job</label><output id="oValue">$4,000</output></div><input type="range" id="value" min="200" max="20000" step="100" value="4000"></div>
-        <div class="field"><div class="field-top"><label for="rate">Extra who'd hire you with a good website</label><output id="oRate">2%</output></div><input type="range" id="rate" min="1" max="30" value="2"></div>
+        <div class="field"><div class="field-top"><label for="rate">Extra who'd hire you with a good website</label><output id="oRate">1%</output></div><input type="range" id="rate" min="1" max="30" value="1"></div>
       </div>
       <div class="calc-r">
         <div class="grain"></div>
-        <small>Extra sales each year</small>
+        <small>Extra work each year</small>
         <div class="calc-big" id="yearly">$3,900</div>
         <div class="per">That's about <span id="monthly">$325</span> a month.</div>
         <div class="calc-rows">
@@ -778,7 +872,7 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
       <div class="plan pro rv">
         <div class="plan-h"><h3>Your website</h3><span class="tag">One time</span></div>
         <p class="desc">Your site, live on your own domain.</p>
-        <div class="price"><b>$<span id="priceNum">500</span></b><span>one time</span></div>
+        <div class="price"><b>$<em id="priceNum">500</em></b><span>one time</span></div>
         <ul>
           <li><svg><use href="#i-check"/></svg>Everything in the sample</li>
           <li><svg><use href="#i-check"/></svg>Services, hours, map and reviews</li>
@@ -859,7 +953,7 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
 const CONFIG = { email: 'samy@afterringhq.com', price: 500, care: 49 };
 const $ = id => document.getElementById(id);
 $('yr').textContent = new Date().getFullYear();
-$('priceNum').textContent = CONFIG.price; $('careNum').textContent = CONFIG.care;
+$('priceNum').textContent = CONFIG.price.toLocaleString('en-US'); $('careNum').textContent = CONFIG.care;
 
 const root = document.documentElement;
 $('themeBtn').addEventListener('click', () => {
@@ -966,6 +1060,60 @@ $('form').addEventListener('submit', async e => {
     err.innerHTML = `Something went wrong. Please email us at <a href="mailto:${CONFIG.email}?subject=${encodeURIComponent('Free website sample: ' + (d.business||''))}">${CONFIG.email}</a> instead.`;
   }
 });
+
+// ---------- motion ----------
+const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+// headline words rise in one by one
+if (!reduce) document.querySelectorAll('h1').forEach(h => {
+  let i = 0;
+  h.innerHTML = h.innerHTML.split(/(<br\s*\/?>)/).map(part => /^<br/.test(part) ? part : part.split(/(\s+)/).map(w => w.trim() ? `<span class="w" style="--i:${i++}">${w}</span>` : w).join('')).join('');
+});
+// scroll progress
+const prog = $('prog');
+const onScroll = () => { const h = document.documentElement; prog.style.setProperty('--p', (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)).toFixed(4)); };
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+// cards light up under the pointer
+if (fine) document.querySelectorAll('.b,.hcard,.plan,.point,.calc-l,.final').forEach(el => {
+  el.classList.add('glow');
+  el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.setProperty('--mx', (e.clientX - r.left) + 'px'); el.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
+});
+// buttons lean a little toward the cursor
+if (fine && !reduce) document.querySelectorAll('.btn-orange,.btn-dark').forEach(b => {
+  b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${((e.clientX - r.left) / r.width - .5) * 6}px,${((e.clientY - r.top) / r.height - .5) * 5}px)`; });
+  b.addEventListener('pointerleave', () => { b.style.transform = ''; });
+});
+// hero phone tilts with the pointer, chips drift the other way
+const stage = document.querySelector('.stage');
+if (fine && !reduce && stage) {
+  const phone = stage.querySelector('.phone'); const ch = [...stage.querySelectorAll('.chip')];
+  stage.addEventListener('pointermove', e => {
+    const r = stage.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    phone.style.setProperty('--ry', (x * 14).toFixed(2) + 'deg'); phone.style.setProperty('--rx', (-y * 10).toFixed(2) + 'deg');
+    ch.forEach((c, i) => { const d = i % 2 ? 1 : -1; c.style.setProperty('--cx', (x * 18 * d).toFixed(1) + 'px'); c.style.setProperty('--cy', (y * 14 * d).toFixed(1) + 'px'); });
+  });
+  stage.addEventListener('pointerleave', () => { phone.style.setProperty('--ry', '0deg'); phone.style.setProperty('--rx', '0deg'); ch.forEach(c => { c.style.setProperty('--cx', '0px'); c.style.setProperty('--cy', '0px'); }); });
+}
+// before / after: drag, keyboard, and a short sweep the first time it scrolls into view
+const ba = $('ba'), baRange = $('baRange');
+const setPos = v => ba.style.setProperty('--pos', v + '%');
+baRange.addEventListener('input', () => setPos(baRange.value));
+let baShown = false;
+new IntersectionObserver((es, o) => es.forEach(e => {
+  if (!e.isIntersecting || baShown || reduce) return; baShown = true; o.disconnect();
+  const t0 = performance.now(), keys = [[0, 50], [700, 82], [1500, 22], [2300, 50]];
+  const step = now => { const t = now - t0; let k = keys.findIndex(([at]) => at > t); if (k < 0) { setPos(50); baRange.value = 50; return; }
+    const [a0, v0] = keys[k - 1] || keys[0], [a1, v1] = keys[k]; const p = Math.min(1, (t - a0) / (a1 - a0)); const ease = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+    const v = v0 + (v1 - v0) * ease; setPos(v.toFixed(2)); baRange.value = v; requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}), {threshold:.45}).observe(ba);
+// price counts up when the pricing section appears
+let priceDone = false;
+new IntersectionObserver((es, o) => es.forEach(e => {
+  if (!e.isIntersecting || priceDone || reduce) return; priceDone = true; o.disconnect();
+  const el = $('priceNum'), end = CONFIG.price, t0 = performance.now();
+  const step = now => { const p = Math.min(1, (now - t0) / 900); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US'); if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}), {threshold:.5}).observe($('pricing'));
 </script>
 </body>
 </html>

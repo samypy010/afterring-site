@@ -335,6 +335,8 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radiu
 .price{display:flex;align-items:baseline;gap:8px;margin:30px 0 28px}
 .price b{font-size:3.6rem;font-weight:500;letter-spacing:-.06em;line-height:1}
 .price span{color:var(--muted);font-size:.95rem}
+.price-text{flex-wrap:wrap;row-gap:4px}
+.price-text b{font-size:clamp(2.4rem,9vw,3.4rem);white-space:nowrap}
 .price sup{font-size:.4em;letter-spacing:-.02em;vertical-align:top;position:relative;top:.35em;margin-left:2px}
 .plan ul{list-style:none;display:flex;flex-direction:column;gap:13px;margin-bottom:34px;flex:1}
 .plan li{display:flex;gap:11px;font-size:.95rem;color:var(--ink-2)}
@@ -588,7 +590,7 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px
   <div class="wrap">
     <div class="badge rv"><b>New</b>See your website before you pay</div>
     <h1 class="rv">Your new website,<br>built before you pay.</h1>
-    <p class="sub rv">Homeowners find contractors on Google, then judge them by their website. We build a fast, phone-friendly site for your business first, for free. Like it? It's yours for one simple price.</p>
+    <p class="sub rv">Homeowners find contractors on Google, then judge them by their website. We build a fast, phone-friendly site for your business first, for free. Like it? Contact us and we'll make it yours.</p>
 
     <div class="stage rv" aria-label="Example: a free sample website for a local concrete contractor">
       <div class="grain"></div>
@@ -841,7 +843,7 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px
         <div class="per">That's about <span id="monthly">$325</span> a month.</div>
         <div class="calc-rows">
           <div class="calc-row"><span>Extra jobs per month</span><b id="jobs">5.4</b></div>
-          <div class="calc-row"><span>Jobs to pay for the site</span><b id="cover">7</b></div>
+          <div class="calc-row"><span>Extra jobs per year</span><b id="cover">65</b></div>
         </div>
         <p class="calc-note">An estimate from your inputs, not a promise of results.</p>
       </div>
@@ -853,8 +855,8 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker rv">Pricing</span>
-      <h2 class="rv">One simple price.</h2>
-      <p class="sub rv">See your sample first. Pay only if you want it live.</p>
+      <h2 class="rv">See it first.<br>Then let's talk.</h2>
+      <p class="sub rv">Your sample is free. If you want it live, email us and we'll put together a quote for your business.</p>
     </div>
     <div class="pricing">
       <div class="plan rv">
@@ -870,9 +872,9 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px
         <a href="#start" class="btn btn-gray btn-lg">Get my free sample</a>
       </div>
       <div class="plan pro rv">
-        <div class="plan-h"><h3>Your website</h3><span class="tag">One time</span></div>
+        <div class="plan-h"><h3>Your website</h3><span class="tag">Custom quote</span></div>
         <p class="desc">Your site, live on your own domain.</p>
-        <div class="price"><b>$<em id="priceNum">500</em></b><span>one time</span></div>
+        <div class="price price-text"><b>Contact us</b><span>for a quote</span></div>
         <ul>
           <li><svg><use href="#i-check"/></svg>Everything in the sample</li>
           <li><svg><use href="#i-check"/></svg>Services, hours, map and reviews</li>
@@ -880,7 +882,7 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px
           <li><svg><use href="#i-check"/></svg>Set up on your domain and Google listing</li>
           <li><svg><use href="#i-check"/></svg>Free small changes for 30 days</li>
         </ul>
-        <a href="#start" class="btn btn-orange btn-lg">Get started <svg><use href="#i-arrow"/></svg></a>
+        <a href="mailto:samy@afterringhq.com?subject=Website%20quote" class="btn btn-orange btn-lg">Email samy@afterringhq.com <svg><use href="#i-arrow"/></svg></a>
         <p class="desc" style="margin-top:14px;font-size:.8rem">Optional: hosting and edits for $<span id="careNum">49</span>/month. No contract.</p>
       </div>
     </div>
@@ -950,10 +952,10 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px
 </footer>
 
 <script>
-const CONFIG = { email: 'samy@afterringhq.com', price: 500, care: 49 };
+const CONFIG = { email: 'samy@afterringhq.com', care: 49 };
 const $ = id => document.getElementById(id);
 $('yr').textContent = new Date().getFullYear();
-$('priceNum').textContent = CONFIG.price.toLocaleString('en-US'); $('careNum').textContent = CONFIG.care;
+$('careNum').textContent = CONFIG.care;
 
 const root = document.documentElement;
 $('themeBtn').addEventListener('click', () => {
@@ -1013,7 +1015,7 @@ function calc(){
   const jobs = c * 52 / 12 * r, mo = jobs * v;
   $('yearly').textContent = fmt(mo * 12); $('monthly').textContent = fmt(mo);
   $('jobs').textContent = jobs.toFixed(1);
-  $('cover').textContent = Math.max(1, Math.ceil(CONFIG.price / v));
+  $('cover').textContent = Math.round(jobs * 12);
 }
 ['calls','value','rate'].forEach(id => $(id).addEventListener('input', calc)); calc();
 
@@ -1106,14 +1108,6 @@ new IntersectionObserver((es, o) => es.forEach(e => {
     const v = v0 + (v1 - v0) * ease; setPos(v.toFixed(2)); baRange.value = v; requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }), {threshold:.45}).observe(ba);
-// price counts up when the pricing section appears
-let priceDone = false;
-new IntersectionObserver((es, o) => es.forEach(e => {
-  if (!e.isIntersecting || priceDone || reduce) return; priceDone = true; o.disconnect();
-  const el = $('priceNum'), end = CONFIG.price, t0 = performance.now();
-  const step = now => { const p = Math.min(1, (now - t0) / 900); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US'); if (p < 1) requestAnimationFrame(step); };
-  requestAnimationFrame(step);
-}), {threshold:.5}).observe($('pricing'));
 </script>
 </body>
 </html>

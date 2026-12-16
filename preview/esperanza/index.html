@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Esperanza Concrete Design | Concrete Contractor in Knoxville, TN</title>
+<meta name="description" content="Foundations, walls, slabs and full site concrete for commercial and residential builds across Knoxville and East Tennessee. Send your plans for a free estimate.">
+<meta name="theme-color" content="#0b0c0c">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="https://esperanzaconcretedesign.com/assets/logo-truck.png">
+<link rel="preconnect" href="https://esperanzaconcretedesign.com">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GeneralContractor","name":"Esperanza Concrete Design","url":"https://esperanzaconcretedesign.com/","telephone":"+1-865-773-3069","email":"jake@esperanzacd.com","address":{"@type":"PostalAddress","addressLocality":"Knoxville","addressRegion":"TN","addressCountry":"US"},"areaServed":["Knoxville","Maryville","Farragut","Oak Ridge","Sevierville","Lenoir City","Clinton","Alcoa"]}
+</script>
+<style>
+@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url("assets/fonts/geist-latin.woff2") format("woff2")}
+:root{
+  --bg:#0b0c0c; --bg-2:#121414; --bg-3:#1a1d1d; --line:rgba(255,255,255,.09); --line-2:rgba(255,255,255,.16);
+  --text:#f2f1ee; --muted:#a3a29c; --dim:#8a8983;
+  --light:#efeeea; --light-2:#e3e2dd; --ink:#0f1010; --ink-mute:#55544f;
+  --accent:#ff6a2b; --accent-2:#ff8a55;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --gutter:clamp(1.25rem,4vw,3rem); --max:1360px; --r:18px;
+  --font:"Geist", ui-sans-serif, system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--font);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum"}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--accent);color:#120800}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+html{scrollbar-color:#3a3d3d var(--bg)}
+input,textarea{caret-color:var(--accent)}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5vw,4.6rem)}
+h3{font-size:clamp(1.3rem,1.8vw,1.6rem);letter-spacing:-.02em;line-height:1.1}
+.sub{font-size:clamp(1.05rem,1.3vw,1.2rem);line-height:1.55;color:var(--muted);max-width:56ch;margin:1.2rem 0 0;text-wrap:pretty}
+.light{background:var(--light);color:var(--ink)}
+.light .sub{color:var(--ink-mute)}
+section{position:relative}
+.sec{padding-block:clamp(5.5rem,11vw,10rem)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1.5rem 3rem;margin-bottom:clamp(2.5rem,5vw,4rem)}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:.7rem;min-height:52px;padding:0 .5rem 0 1.4rem;border:0;border-radius:999px;background:var(--accent);color:#140700;font-weight:600;font-size:1rem;letter-spacing:-.01em;cursor:pointer;overflow:hidden;isolation:isolate;transition:transform .25s var(--ease);box-shadow:0 10px 30px -12px rgba(255,106,43,.7)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:#fff;transform:translateY(101%);transition:transform .45s var(--ease)}
+.btn:hover::before{transform:none}
+.btn:active{transform:scale(.97)}
+.btn .arr{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.12)}
+.btn .arr svg{width:16px;height:16px;transition:transform .45s var(--ease)}
+.btn:hover .arr svg{transform:translateX(3px)}
+.btn.ghost{background:rgba(255,255,255,.08);color:var(--text);box-shadow:inset 0 0 0 1px var(--line-2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn.ghost::before{background:rgba(255,255,255,.14)}
+.btn.ghost .arr{background:rgba(255,255,255,.1)}
+
+/* nav */
+.nav{position:fixed;z-index:60;top:14px;left:50%;width:min(calc(100% - 2*var(--gutter)),1120px);transform:translateX(-50%);display:flex;align-items:center;gap:1.4rem;padding:.45rem .45rem .45rem 1.1rem;border-radius:999px;background:rgba(14,15,15,.55);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),0 20px 40px -20px rgba(0,0,0,.6);transition:transform .5s var(--ease)}
+.nav.hide{transform:translate(-50%,-140%)}
+.brand{display:flex;align-items:center;gap:.65rem;margin-right:auto;font-weight:600;letter-spacing:-.02em;font-size:1.02rem;white-space:nowrap}
+.brand img{width:44px;filter:invert(1)}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;padding:.55rem .85rem;border-radius:999px;font-size:.92rem;color:#d4d3cf;transition:background-color .25s,color .25s}
+.nav ul a:hover{background:rgba(255,255,255,.08);color:#fff}
+.nav .tel{font-size:.92rem;font-weight:500;color:#d4d3cf;white-space:nowrap}
+.nav .tel:hover{color:#fff}
+.nav .btn{min-height:44px;padding:0 .3rem 0 1.05rem;font-size:.92rem}
+.nav .btn .arr{width:34px;height:34px}
+@media (max-width:1020px){.nav ul{display:none}}
+@media (max-width:640px){.nav .tel{display:none}.nav .btn .t{display:none}.nav .btn{padding:0 .3rem}.brand span{font-size:.95rem}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#000}
+.hero-media{position:absolute;inset:0;will-change:transform}
+.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.hero-media video.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,0) 70%),linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 26%,rgba(0,0,0,.1) 45%,rgba(0,0,0,.85) 100%);pointer-events:none}
+.hero-in{position:absolute;inset:auto 0 0;z-index:2;padding-bottom:clamp(1.6rem,4vw,2.6rem)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem;align-items:end}
+.hero h1{font-size:clamp(3rem,7.2vw,6rem);max-width:12ch;letter-spacing:-.045em;line-height:.95}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.hero h1 .w > span{display:inline-block}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .sub{color:#d6d5d0;max-width:50ch}
+.ctas{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}
+.reel{width:300px;padding:.9rem;border-radius:16px;background:rgba(14,15,15,.5);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.reel-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#c2c1bc}
+.reel-top .live{display:flex;align-items:center;gap:.45rem}
+.reel-top .live i{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,106,43,.6)}70%{box-shadow:0 0 0 8px rgba(255,106,43,0)}100%{box-shadow:0 0 0 0 rgba(255,106,43,0)}}
+.reel-name{margin-top:.55rem;font-weight:600;letter-spacing:-.01em;line-height:1.25}
+.reel-name span{display:block;font-weight:400;font-size:.86rem;color:#c2c1bc}
+.reel-bars{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:.8rem}
+.reel-bars button{height:22px;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.reel-bars button::before,.reel-bars button i{content:"";position:absolute;left:0;top:10px;height:3px;border-radius:3px}
+.reel-bars button::before{right:0;background:rgba(255,255,255,.2)}
+.reel-bars button i{width:0;background:#fff}
+.reel-bars button.done i{width:100%}
+.reel-bars button[aria-current="true"] i{width:var(--p,0%)}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:clamp(1.6rem,3vw,2.4rem);padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);font-size:.9rem;color:#d6d5d0}
+.facts span{display:flex;align-items:center;gap:.5rem}
+.facts svg{width:16px;height:16px;color:var(--accent)}
+@media (max-width:900px){.reel{display:none}.hero-grid{grid-template-columns:1fr}}
+
+/* marquee */
+.marquee{overflow:hidden;border-bottom:1px solid var(--line);padding-block:1.5rem;background:var(--bg)}
+.marquee-track{display:flex;width:max-content;animation:mq 70s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{display:flex;align-items:center;gap:2.2rem;padding-right:2.2rem;font-size:clamp(1.1rem,1.8vw,1.45rem);font-weight:500;letter-spacing:-.02em;color:#c9c8c3;white-space:nowrap}
+.marquee-track span::after{content:"";width:7px;height:7px;background:var(--accent);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* statement */
+.statement p{margin:0;font-size:clamp(1.9rem,3.8vw,3.5rem);line-height:1.14;letter-spacing:-.035em;font-weight:500;max-width:30ch;text-wrap:pretty}
+.js .statement .word{opacity:.15}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,6rem)}
+.svc-list{list-style:none;margin:0;padding:0}
+.svc{padding-block:clamp(1.6rem,4vh,2.6rem);border-top:1px solid var(--line);min-height:46vh;display:flex;flex-direction:column;justify-content:center}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc .num{font-size:.85rem;color:var(--dim)}
+.svc h3{font-size:clamp(2rem,3.6vw,3.2rem);letter-spacing:-.04em;margin-top:.5rem;color:#6f6e69;transition:color .5s var(--ease)}
+.svc p{margin:.9rem 0 0;max-width:44ch;color:var(--muted);opacity:.5;transition:opacity .5s var(--ease)}
+.svc ul{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 0;padding:0;list-style:none;opacity:.5;transition:opacity .5s var(--ease)}
+.svc ul li{padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line-2);font-size:.84rem;color:#d6d5d0}
+.svc.on h3{color:var(--text)}
+.svc.on p,.svc.on ul{opacity:1}
+.svc .m-img{display:none}
+.svc-stage{position:sticky;top:12vh;height:76vh;border-radius:var(--r);overflow:hidden;background:var(--bg-3)}
+.svc-stage figure{position:absolute;inset:0;margin:0;clip-path:inset(100% 0 0 0);transition:clip-path 1s var(--ease)}
+.svc-stage figure.on{clip-path:inset(0 0 0 0);z-index:2}
+.svc-stage figure.was{clip-path:inset(0 0 0 0);z-index:1}
+.svc-stage img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.4s var(--ease)}
+.svc-stage figure.on img{transform:scale(1)}
+.svc-stage figcaption{position:absolute;left:1rem;bottom:1rem;padding:.5rem .85rem;border-radius:999px;background:rgba(10,11,11,.65);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.84rem;color:#ecebe7}
+@media (max-width:900px){
+  .svc-grid{grid-template-columns:1fr}
+  .svc-stage{display:none}
+  .svc{min-height:0}
+  .svc h3{color:var(--text)}.svc p,.svc ul{opacity:1}
+  .svc .m-img{display:block;margin-top:1.2rem;border-radius:14px;aspect-ratio:16/10;width:100%;object-fit:cover}
+}
+
+/* before / after */
+.ba-wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(2rem,4.5vw,4.5rem);align-items:center}
+.ba-side .sub{max-width:34ch}
+.ba-main{width:100%;max-width:calc((100svh - 190px) * 4 / 3);justify-self:end}
+.ba-tabs{display:grid;gap:.5rem;margin-top:2.2rem}
+.ba-tabs button{display:grid;grid-template-columns:68px minmax(0,1fr);gap:1rem;align-items:center;width:100%;padding:.55rem;border:0;border-radius:16px;background:transparent;text-align:left;color:var(--ink);cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);transition:background-color .35s var(--ease),box-shadow .35s var(--ease),transform .35s var(--ease)}
+.ba-tabs button:hover{background:rgba(255,255,255,.6)}
+.ba-tabs button img{width:68px;height:51px;border-radius:10px;object-fit:cover}
+.ba-tabs button b{display:block;font-weight:600;letter-spacing:-.01em}
+.ba-tabs button small{display:block;margin-top:.15rem;font-size:.86rem;color:var(--ink-mute)}
+.ba-tabs button[aria-selected="true"]{background:#fff;box-shadow:inset 0 0 0 1px rgba(0,0,0,.04),0 14px 30px -16px rgba(0,0,0,.4)}
+.ba{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:#cfcdc7;user-select:none;-webkit-user-select:none;box-shadow:0 40px 80px -40px rgba(0,0,0,.45)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .before{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 20px rgba(0,0,0,.35);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.5);transition:transform .3s var(--ease)}
+.ba:active .knob{transform:scale(.9)}
+.ba .knob svg{width:26px;height:26px}
+.ba .tag{position:absolute;top:1rem;padding:.45rem .85rem;border-radius:999px;background:rgba(10,11,11,.65);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font-size:.84rem;font-weight:500;pointer-events:none}
+.ba .tag.l{left:1rem}.ba .tag.r{right:1rem}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.ba:has(input:focus-visible) .knob{outline:3px solid var(--accent);outline-offset:3px}
+.ba-cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;margin-top:1rem;font-size:.95rem;color:var(--ink-mute)}
+.ba-cap b{color:var(--ink);font-weight:600}
+@media (max-width:900px){
+  .ba-wrap{grid-template-columns:minmax(0,1fr)}
+  .ba-main{max-width:none}
+  .ba-tabs{grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);overflow-x:auto;scrollbar-width:none;margin:1.6rem calc(-1 * var(--gutter)) 0;padding:0 var(--gutter) .4rem}
+}
+
+/* case study horizontal */
+.case{overflow:hidden;background:var(--bg)}
+.case-pin{height:100svh;display:flex;align-items:center}
+.case-track{display:flex;align-items:center;gap:1.2rem;padding-left:var(--gutter);will-change:transform}
+.case-intro{flex:none;width:min(470px,84vw);padding-right:2rem}
+.case-intro .meta{font-size:.9rem;color:var(--muted)}
+.case-intro h2{font-size:clamp(2.4rem,4.4vw,4rem);margin-top:.8rem}
+.checks{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:.7rem}
+.checks li{display:grid;grid-template-columns:24px 1fr;gap:.75rem;color:#d6d5d0;line-height:1.45}
+.checks svg{width:24px;height:24px;padding:5px;border-radius:50%;background:rgba(255,106,43,.16);color:var(--accent)}
+.shot{flex:none;width:min(62vw,880px);height:min(72svh,640px);border-radius:var(--r);overflow:hidden;position:relative;background:var(--bg-3);cursor:zoom-in;padding:0;border:0}
+.shot.tall{width:min(40vw,520px)}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.shot:hover img{transform:scale(1.04)}
+.shot span{position:absolute;left:1rem;bottom:1rem;padding:.45rem .8rem;border-radius:999px;background:rgba(10,11,11,.65);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.84rem;color:#fff}
+.case-end{flex:none;width:min(360px,80vw);display:grid;place-items:center;padding-right:var(--gutter)}
+.case-end button{width:200px;height:200px;border-radius:50%;border:1px solid var(--line-2);background:transparent;color:var(--text);font-size:1.05rem;font-weight:500;cursor:pointer;transition:background-color .4s var(--ease),color .4s,transform .4s var(--ease),border-color .4s}
+.case-end button:hover{background:var(--accent);color:#140700;transform:scale(1.05);border-color:var(--accent)}
+@media (max-width:900px){
+  .case-pin{height:auto;padding-block:5rem;display:block}
+  .case-intro{width:auto;padding:0 var(--gutter) 2rem}
+  .case-track{display:block;padding:0}
+  .case-shots{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:var(--gutter);scrollbar-width:none}
+  .case-shots > *{scroll-snap-align:center}
+  .shot,.shot.tall{width:82vw;height:62vw}
+  .case-end{width:auto;padding:0}
+  .case-end button{width:150px;height:150px;margin-left:var(--gutter)}
+}
+@media (min-width:901px){.case-shots{display:contents}}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(230px,auto);gap:1rem}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;padding:1.6rem;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;justify-content:flex-end;min-height:240px}
+.tile h3,.tile p,.tile .big,.tile .steps-mini{position:relative;z-index:2}
+.tile p{margin:.6rem 0 0;color:var(--muted);font-size:.98rem;max-width:42ch}
+.tile .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.tile:hover .bg{transform:scale(1.05)}
+.tile.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.85));z-index:1}
+.tile.photo p{color:#dcdbd6}
+.t1{grid-column:span 4;grid-row:span 2}
+.t2,.t3{grid-column:span 2}
+.t4,.t5{grid-column:span 3}
+.tile .big{font-size:clamp(3.6rem,6vw,5.2rem);font-weight:600;letter-spacing:-.05em;line-height:.9;color:var(--accent)}
+.tile .icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(255,106,43,.14);color:var(--accent);margin-bottom:auto}
+.tile .icon svg{width:22px;height:22px}
+.steps-mini{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1rem}
+.steps-mini span{padding:.35rem .7rem;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:.82rem;color:#f0efeb}
+@media (max-width:900px){.bento{grid-template-columns:1fr 1fr}.t1{grid-column:span 2;grid-row:span 1;min-height:400px}.t2,.t3{grid-column:span 1}.t4,.t5{grid-column:span 2}}
+@media (max-width:560px){.bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5{grid-column:span 1}}
+
+/* projects */
+.filter{display:flex;gap:.3rem;padding:.3rem;border-radius:999px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line)}
+.filter button{min-height:40px;padding:0 1rem;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:.9rem;font-weight:500;cursor:pointer;transition:background-color .3s,color .3s}
+.filter button[aria-pressed="true"]{background:var(--text);color:var(--ink)}
+.filter sup{font-size:.7em;margin-left:.25em;opacity:.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem 1.2rem}
+.card{display:block;width:100%;text-align:left;padding:0;border:0;background:none;cursor:pointer;color:inherit}
+.card .ph{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--bg-3)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.card:hover img{transform:scale(1.06)}
+.card .ph::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35);opacity:0;transition:opacity .4s}
+.card:hover .ph::after{opacity:1}
+.card .view{position:absolute;z-index:2;left:50%;top:50%;padding:.65rem 1.05rem;border-radius:999px;background:#fff;color:var(--ink);font-size:.88rem;font-weight:600;white-space:nowrap;transform:translate(-50%,-30%);opacity:0;transition:opacity .35s var(--ease),transform .45s var(--ease)}
+.card:hover .view,.card:focus-visible .view{opacity:1;transform:translate(-50%,-50%)}
+.card .badge{position:absolute;z-index:2;top:.8rem;left:.8rem;display:flex;align-items:center;gap:.45rem;padding:.4rem .7rem;border-radius:999px;background:rgba(10,11,11,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.78rem;font-weight:500;color:#fff}
+.card .badge i{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+.card .row{display:flex;justify-content:space-between;gap:1rem;margin-top:.9rem}
+.card h3{font-size:1.12rem;letter-spacing:-.015em;line-height:1.25}
+.card .loc{font-size:.9rem;color:var(--muted);margin-top:.25rem}
+.card .count{font-size:.86rem;color:var(--dim);white-space:nowrap;padding-top:.15rem}
+.card.hide{display:none}
+@media (max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+
+/* review */
+.review blockquote{margin:0 auto;max-width:1040px;text-align:center}
+.review .stars{display:flex;justify-content:center;gap:.25rem;color:var(--accent);margin-bottom:1.6rem}
+.review .stars svg{width:22px;height:22px}
+.review blockquote p{margin:0;font-size:clamp(1.8rem,3.6vw,3.2rem);line-height:1.12;letter-spacing:-.035em;font-weight:500;text-wrap:balance}
+.review cite{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.9rem;margin-top:2rem;font-style:normal;font-size:.95rem;color:var(--ink-mute)}
+.review cite b{color:var(--ink);font-weight:600}
+.review cite .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--light);font-weight:600}
+.towns{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:clamp(3.5rem,7vw,6rem) auto 0;max-width:900px;padding:0;list-style:none}
+.towns li{padding:.55rem 1rem;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07);font-size:.92rem;font-weight:500}
+.towns-note{text-align:center;margin-top:1.2rem;color:var(--ink-mute);font-size:.95rem}
+.towns-note a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:.2em}
+
+/* estimate */
+.est-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,6vw,6rem);align-items:start}
+.contact{display:grid;gap:.8rem;margin-top:2.4rem}
+.contact a,.contact div{display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border-radius:14px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);transition:background-color .3s,box-shadow .3s}
+.contact a:hover{background:var(--bg-3);box-shadow:inset 0 0 0 1px var(--line-2)}
+.contact .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,106,43,.14);color:var(--accent);flex:none}
+.contact .ic svg{width:20px;height:20px}
+.contact small{display:block;font-size:.82rem;color:var(--dim)}
+.contact b{font-weight:600;letter-spacing:-.01em}
+.form{border-radius:22px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line),0 40px 80px -40px rgba(0,0,0,.8);padding:clamp(1.4rem,3vw,2.2rem)}
+.prog{display:flex;align-items:center;gap:.8rem;font-size:.86rem;color:var(--muted)}
+.prog .bar{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+.prog .bar i{display:block;height:100%;width:33.3%;background:var(--accent);border-radius:4px;transition:width .6s var(--ease)}
+.step{display:none;margin-top:1.6rem}
+.step.on{display:block;animation:stepIn .55s var(--ease)}
+@keyframes stepIn{from{opacity:0;transform:translateX(18px)}}
+.step h3{font-size:1.6rem;letter-spacing:-.03em}
+.step .hint{color:var(--muted);font-size:.95rem;margin:.4rem 0 0}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.3rem}
+.kind{position:relative}
+.kind input{position:absolute;opacity:0}
+.kind span{display:flex;flex-direction:column;gap:.35rem;min-height:124px;padding:1.1rem;border-radius:14px;background:var(--bg-3);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer;transition:box-shadow .3s,background-color .3s}
+.kind span svg{width:26px;height:26px;color:var(--muted);margin-bottom:auto;transition:color .3s}
+.kind b{font-weight:600}
+.kind small{font-size:.86rem;color:var(--muted)}
+.kind input:checked + span{box-shadow:inset 0 0 0 2px var(--accent);background:rgba(255,106,43,.07)}
+.kind input:checked + span svg{color:var(--accent)}
+.kind input:focus-visible + span{outline:2px solid var(--accent);outline-offset:3px}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.2rem}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0}
+.chips span{display:inline-flex;align-items:center;min-height:42px;padding:0 .95rem;border-radius:999px;background:var(--bg-3);box-shadow:inset 0 0 0 1px var(--line);font-size:.9rem;cursor:pointer;transition:background-color .25s,box-shadow .25s,color .25s}
+.chips input:checked + span{background:var(--text);color:var(--ink);box-shadow:none}
+.chips input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+.lbl{display:block;font-size:.86rem;font-weight:500;color:#d6d5d0;margin:1.2rem 0 .5rem}
+.fld{width:100%;min-height:52px;padding:.8rem 1rem;border:0;border-radius:12px;background:var(--bg-3);box-shadow:inset 0 0 0 1px var(--line);color:var(--text);font-size:1rem;transition:box-shadow .25s}
+textarea.fld{min-height:110px;resize:vertical;line-height:1.5}
+select.fld{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23a3a29c' stroke-width='1.8'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.6rem}
+select.fld option{background:#1a1d1d}
+.fld::placeholder{color:#8a8983}
+.fld:focus{outline:none;box-shadow:inset 0 0 0 2px var(--accent)}
+.fld.bad{box-shadow:inset 0 0 0 2px #ff5a4f}
+.err{display:block;color:#ff8a80;font-size:.86rem;margin-top:.4rem;min-height:1em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 .9rem}
+.dz{position:relative;display:flex;align-items:center;gap:1rem;padding:1.1rem;border-radius:14px;border:1.5px dashed rgba(255,255,255,.22);background:rgba(255,255,255,.02);cursor:pointer;transition:border-color .25s,background-color .25s}
+.dz:hover,.dz.over{border-color:var(--accent);background:rgba(255,106,43,.06)}
+.dz .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(255,106,43,.14);color:var(--accent);flex:none}
+.dz .ic svg{width:22px;height:22px}
+.dz b{display:block;font-weight:600;font-size:.98rem}
+.dz small{color:var(--muted);font-size:.86rem}
+.dz input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.files{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.4rem}
+.files li{display:flex;align-items:center;gap:.7rem;padding:.6rem .8rem;border-radius:10px;background:var(--bg-3);font-size:.9rem;animation:stepIn .4s var(--ease)}
+.files li svg{width:16px;height:16px;color:var(--accent);flex:none}
+.files li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.files li em{font-style:normal;color:var(--dim)}
+.files li button{border:0;background:none;color:var(--muted);cursor:pointer;padding:.3rem;line-height:0}
+.files li button svg{color:inherit}
+.nav-btns{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.8rem}
+.back{border:0;background:none;color:var(--muted);font-size:.95rem;cursor:pointer;padding:.6rem 0}
+.back:hover{color:var(--text)}
+.back.off{visibility:hidden}
+.done{display:none;text-align:center;padding:2.5rem 1rem}
+.done.on{display:block;animation:stepIn .6s var(--ease)}
+.done .ok{width:84px;height:84px;margin:0 auto 1.4rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,106,43,.14);color:var(--accent)}
+.done .ok svg{width:40px;height:40px;stroke-dasharray:30;stroke-dashoffset:30;animation:draw .7s .25s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.done h3{font-size:2rem}
+.done p{color:var(--muted);max-width:40ch;margin:.8rem auto 0}
+.done .note{font-size:.82rem;color:var(--dim);margin-top:1.4rem}
+@media (max-width:900px){.est-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.two,.kinds{grid-template-columns:1fr}}
+
+/* concrete calculator */
+.calc-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:1rem}
+.calc-viz{position:relative;border-radius:22px;overflow:hidden;min-height:460px;display:flex;flex-direction:column;justify-content:flex-end;background:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px) 0 0/22px 22px,radial-gradient(120% 90% at 55% 55%,#1d2020 0%,#111313 70%);box-shadow:inset 0 0 0 1px var(--line)}
+.calc-viz svg{display:block;width:100%;height:auto}
+.calc-viz text{font:500 14px var(--font);fill:#d6d5d0;letter-spacing:-.01em}
+.calc-out{position:absolute;left:clamp(1.2rem,3vw,2rem);top:clamp(1.2rem,3vw,1.8rem);z-index:2}
+.calc-out .lab{font-size:.86rem;color:var(--muted)}
+.calc-out .big{margin-top:.35rem;font-size:clamp(3.4rem,6.4vw,5.8rem);font-weight:600;letter-spacing:-.055em;line-height:.9;font-variant-numeric:tabular-nums}
+.calc-out .big small{font-size:.3em;font-weight:500;letter-spacing:-.01em;color:var(--accent);margin-left:.25em}
+.calc-out .trucks{display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;padding:.45rem .8rem;border-radius:999px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px var(--line);font-size:.9rem;color:#e4e3df}
+.calc-out .trucks svg{width:18px;height:18px;color:var(--accent)}
+.calc-ctl{border-radius:22px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:clamp(1.4rem,3vw,2rem);display:flex;flex-direction:column;gap:1.5rem}
+.rng-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.55rem}
+.rng-top label{font-weight:500}
+.rng-top .val{display:flex;align-items:center}
+.num{width:5.4rem;min-height:40px;padding:.3rem .65rem;border:0;border-radius:10px;background:var(--bg-3);box-shadow:inset 0 0 0 1px var(--line);color:var(--text);font-size:1rem;text-align:right;font-variant-numeric:tabular-nums;-moz-appearance:textfield;transition:box-shadow .25s}
+.num::-webkit-inner-spin-button,.num::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.num:focus{outline:none;box-shadow:inset 0 0 0 2px var(--accent)}
+.unit{display:inline-block;width:1.6rem;margin-left:.45rem;font-size:.9rem;color:var(--dim)}
+.sl{-webkit-appearance:none;appearance:none;display:block;width:100%;height:26px;margin:0;background:transparent;cursor:pointer;--p:50%}
+.sl:focus{outline:none}
+.sl::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent) var(--p),rgba(255,255,255,.12) var(--p))}
+.sl::-moz-range-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent) var(--p),rgba(255,255,255,.12) var(--p))}
+.sl::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,106,43,.16),0 4px 12px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
+.sl::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,106,43,.16),0 4px 12px rgba(0,0,0,.45)}
+.sl:active::-webkit-slider-thumb{transform:scale(1.15)}
+.sl:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px var(--accent),0 4px 12px rgba(0,0,0,.45)}
+.sl:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--accent)}
+.tog{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1.3rem;border-top:1px solid var(--line)}
+.tog b{display:block;font-weight:500}
+.tog small{color:var(--dim);font-size:.84rem}
+.switch{position:relative;width:48px;height:28px;flex:none}
+.switch input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer;z-index:1}
+.switch span{position:absolute;inset:0;border-radius:999px;background:rgba(255,255,255,.14);transition:background-color .3s}
+.switch span::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .4s var(--ease)}
+.switch input:checked + span{background:var(--accent)}
+.switch input:checked + span::after{transform:translateX(20px)}
+.switch input:focus-visible + span{outline:2px solid var(--accent);outline-offset:3px}
+.calc-act{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.calc-note{margin:0;font-size:.84rem;color:var(--dim);max-width:30ch}
+.from-calc{display:inline-flex;align-items:center;gap:.5rem;margin:1rem 0 0;padding:.45rem .85rem;border-radius:999px;background:rgba(255,106,43,.12);color:var(--accent-2);font-size:.86rem;font-weight:500}
+.from-calc svg{width:15px;height:15px}
+.form.pulse{animation:formPulse 1.4s var(--ease)}
+@keyframes formPulse{0%{box-shadow:inset 0 0 0 2px var(--accent),0 0 0 0 rgba(255,106,43,.45)}100%{box-shadow:inset 0 0 0 1px var(--line),0 0 0 26px rgba(255,106,43,0)}}
+@media (max-width:600px){.calc-viz text{font-size:24px}}
+@media (max-width:900px){.calc-grid{grid-template-columns:minmax(0,1fr)}.calc-viz{min-height:0}.calc-out{position:static;padding:1.4rem 1.4rem 0}}
+
+/* footer */
+footer{padding-top:clamp(4rem,8vw,6rem);border-top:1px solid var(--line);overflow:hidden}
+.foot{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:2rem}
+.foot p{color:var(--muted);font-size:.95rem;max-width:34ch;margin:1rem 0 0}
+.foot h4{margin:0 0 1rem;font-size:.86rem;font-weight:500;color:var(--dim)}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;font-size:.95rem;color:#d6d5d0}
+.foot ul a:hover{color:#fff}
+.wordmark{margin-top:clamp(3rem,6vw,5rem);font-size:clamp(4rem,17.5vw,17rem);font-weight:700;letter-spacing:-.065em;line-height:.76;color:#1d2020;white-space:nowrap;text-align:center;user-select:none}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-block:1.4rem 6rem;border-top:1px solid var(--line);font-size:.84rem;color:var(--dim);position:relative;z-index:2;background:var(--bg)}
+.legal a{color:var(--muted)}
+.legal a:hover{color:var(--accent)}
+@media (max-width:860px){.foot{grid-template-columns:1fr 1fr}}
+@media (min-width:641px){.legal{padding-bottom:1.6rem}}
+
+/* mobile bar */
+.mbar{display:none}
+@media (max-width:640px){
+  .mbar{position:fixed;z-index:70;left:.7rem;right:.7rem;bottom:calc(.7rem + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1.4fr;gap:.5rem;transform:translateY(160%);transition:transform .5s var(--ease)}
+  .mbar.on{transform:none}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:54px;border-radius:999px;font-weight:600;font-size:.95rem}
+  .mbar a:first-child{background:rgba(20,22,22,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px var(--line-2);color:var(--text)}
+  .mbar a:last-child{background:var(--accent);color:#140700}
+  .mbar svg{width:18px;height:18px}
+}
+
+/* lightbox */
+dialog.lb{width:100vw;height:100svh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(8,9,9,.97);color:var(--text)}
+dialog.lb[open]{display:grid;grid-template-rows:auto 1fr auto;animation:fade .35s var(--ease)}
+dialog.lb::backdrop{background:transparent}
+@keyframes fade{from{opacity:0}}
+.lb-top{display:flex;align-items:center;gap:1rem;padding:1rem var(--gutter)}
+.lb-top h3{margin-right:auto;font-size:1.3rem}
+.lb-top h3 small{display:block;margin-top:.3rem;font-size:.86rem;font-weight:400;letter-spacing:0;color:var(--muted)}
+.lb-count{font-size:.9rem;color:var(--muted)}
+.icon-btn{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:inherit;cursor:pointer;transition:background-color .25s}
+.icon-btn:hover{background:rgba(255,255,255,.16)}
+.icon-btn svg{width:20px;height:20px}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;overflow:hidden;padding:0 calc(var(--gutter) + 60px)}
+.lb-stage img{max-width:100%;max-height:calc(100svh - 210px);object-fit:contain;border-radius:10px;animation:imgIn .5s var(--ease)}
+@keyframes imgIn{from{opacity:0;transform:scale(.98)}}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%)}
+.lb-prev{left:var(--gutter)}.lb-next{right:var(--gutter)}
+.lb-thumbs{display:flex;gap:.45rem;overflow-x:auto;padding:1rem var(--gutter);scrollbar-width:none}
+.lb-thumbs button{flex:none;width:82px;aspect-ratio:4/3;padding:0;border:0;border-radius:8px;overflow:hidden;background:#222;cursor:pointer;opacity:.45;outline-offset:2px;transition:opacity .25s}
+.lb-thumbs button[aria-current="true"]{opacity:1;outline:2px solid var(--accent)}
+.lb-thumbs img{width:100%;height:100%;object-fit:cover}
+@media (max-width:640px){.lb-stage{padding:0 .5rem}.lb-prev,.lb-next{top:auto;bottom:.6rem;transform:none}}
+
+@media (prefers-reduced-motion:reduce){
+  .marquee-track{animation:none;flex-wrap:wrap;width:auto}
+  .js .statement .word{opacity:1}
+  .svc-stage figure,.svc-stage img{transition:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5L19.5 7"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/></symbol>
+  <symbol id="i-lr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 21h18M5 21V5l8-3v19M13 8h6v13"/><path d="M8 7h2M8 11h2M8 15h2M16 12h1M16 16h1"/></g></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v11h14V10"/><path d="M10 21v-6h4v6"/></g></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V8h10v8M12 11h4l3 3v2h-7"/><circle cx="6" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></g></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Esperanza Concrete Design, home"><img src="https://esperanzaconcretedesign.com/assets/logo-truck.png" alt="" width="44" height="23"><span>Esperanza Concrete</span></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#before-after">Before &amp; after</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#calculator">Calculator</a></li>
+    <li><a href="#area">Service area</a></li>
+  </ul></nav>
+  <a class="tel" href="tel:+18657733069">(865) 773-3069</a>
+  <a class="btn" href="#estimate"><span class="t">Get an estimate</span><span class="arr"><svg><use href="#i-arrow"/></svg></span></a>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-label="Introduction">
+  <div class="hero-media" id="heroMedia" aria-hidden="true">
+    <video id="vA" class="on" muted playsinline autoplay preload="auto" poster="https://esperanzaconcretedesign.com/assets/projects/mcnabb-elevate/01.jpg"></video>
+    <video id="vB" muted playsinline preload="none"></video>
+  </div>
+  <div class="hero-in">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div id="heroCopy">
+          <h1 id="heroH">Concrete that keeps the <em>build</em> moving.</h1>
+          <p class="sub">Foundations, walls, slabs and full site packages for commercial and residential builds across East Tennessee. One crew, from layout to the last section of paving.</p>
+          <div class="ctas">
+            <a class="btn" href="#estimate">Send your plans<span class="arr"><svg><use href="#i-arrow"/></svg></span></a>
+            <a class="btn ghost" href="#projects">See the work<span class="arr"><svg><use href="#i-arrow"/></svg></span></a>
+          </div>
+        </div>
+        <div class="reel" aria-label="Drone footage">
+          <div class="reel-top"><span class="live"><i></i>Drone footage</span><span id="reelIdx">1 / 5</span></div>
+          <div class="reel-name" id="reelName" aria-live="polite">McNabb Elevate Program<span>Knoxville, TN</span></div>
+          <div class="reel-bars" id="reelBars"></div>
+        </div>
+      </div>
+      <div class="facts">
+        <span><svg><use href="#i-check"/></svg>Commercial &amp; residential</span>
+        <span><svg><use href="#i-check"/></svg>Licensed &amp; insured</span>
+        <span><svg><use href="#i-check"/></svg>Free estimates</span>
+        <span><svg><use href="#i-pin"/></svg>Knoxville &amp; East Tennessee</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="Recent projects"><div class="marquee-track" id="mq"></div></div>
+
+<section class="statement light sec" aria-label="About">
+  <div class="wrap">
+    <p id="statement">Everything on a build sits on the concrete. So we carry the whole scope ourselves: layout, excavation, forming, rebar, placement and finish. Your footings, walls and slabs land on line, on grade and on schedule, and the rest of the build stays on track.</p>
+  </div>
+</section>
+
+<section class="sec" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2 id="svc-h">The whole concrete scope.<br>One crew.</h2>
+        <p class="sub">From the first stake to the last sidewalk, with no hand-offs between subs.</p>
+      </div>
+    </div>
+    <div class="svc-grid">
+      <ol class="svc-list" id="svcList">
+        <li class="svc" data-img="anderson-county-eoc/03" data-cap="Anderson County EOC · Clinton"><span class="num">01</span><h3>Excavation &amp; layout</h3><p>Every project starts right: precise layout from your plans and clean excavation, so the pour goes down on grade and on line.</p><ul><li>Layout from plans</li><li>Cut, fill &amp; fine grading</li><li>Building pads</li></ul></li>
+        <li class="svc" data-img="blackberry-mountain/03" data-cap="Blackberry Mountain · Walland"><span class="num">02</span><h3>Foundations</h3><p>Full foundation packages built to spec, from footings to backfill-ready walls.</p><ul><li>Footings &amp; stem walls</li><li>Basements &amp; crawlspaces</li><li>Anchor bolts &amp; embeds</li></ul></li>
+        <li class="svc" data-img="mcnabb-elevate/13" data-cap="McNabb Elevate · Knoxville"><span class="num">03</span><h3>Rebar &amp; slab-on-grade</h3><p>Base prep, reinforcement and placement coordinated as one continuous operation.</p><ul><li>Rebar &amp; mesh per engineering</li><li>Vapor barrier</li><li>Pump &amp; direct pour</li></ul></li>
+        <li class="svc" data-img="residential-wall-driveway/03" data-cap="Residential project · Dandridge"><span class="num">04</span><h3>Retaining walls</h3><p>Engineered poured-in-place walls for grade changes and sloped East Tennessee lots.</p><ul><li>Engineered footings</li><li>Drainage &amp; waterproofing</li><li>Structural walls</li></ul></li>
+        <li class="svc" data-img="windriver-lakefront/02" data-cap="Windriver Lakefront Home · Lenoir City"><span class="num">05</span><h3>Flatwork</h3><p>Driveways, sidewalks and patios placed flat, finished clean and jointed to control cracking.</p><ul><li>Driveways &amp; patios</li><li>Broom, trowel &amp; exposed</li><li>Saw-cut joints</li></ul></li>
+        <li class="svc" data-img="mcnabb-elevate/01" data-cap="McNabb Elevate · Knoxville"><span class="num">06</span><h3>Site concrete</h3><p>Every exterior concrete scope on the site plan for commercial projects.</p><ul><li>ADA ramps &amp; walkways</li><li>Dumpster pads &amp; aprons</li><li>Light &amp; heavy-duty paving</li></ul></li>
+      </ol>
+      <div class="svc-stage" id="svcStage" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<section class="light sec" id="before-after" aria-labelledby="ba-h">
+  <div class="wrap ba-wrap">
+    <div class="ba-side">
+      <h2 id="ba-h">Drag to see the pour.</h2>
+      <p class="sub">Same jobs, from the first forms to the finished concrete. Drag the handle, or pick another project.</p>
+      <div class="ba-tabs" role="tablist" aria-label="Choose a project" id="baTabs"></div>
+    </div>
+    <div class="ba-main">
+    <div class="ba" id="ba">
+      <img class="after" id="baAfter" alt="">
+      <img class="before" id="baBefore" alt="">
+      <span class="tag l">Before</span><span class="tag r">After</span>
+      <div class="handle"><div class="knob"><svg><use href="#i-lr"/></svg></div></div>
+      <input type="range" min="0" max="100" value="50" step="0.1" id="baRange" aria-label="Before and after comparison, slide to reveal">
+    </div>
+    <div class="ba-cap"><span id="baCap"></span><span id="baLoc"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="case" aria-labelledby="case-h">
+  <div class="case-pin" id="casePin">
+    <div class="case-track" id="caseTrack">
+      <div class="case-intro">
+        <span class="meta">Featured project · Sutherland Ave, Knoxville</span>
+        <h2 id="case-h">McNabb Elevate Program</h2>
+        <p class="sub" style="color:#cfceca">From the first footing layout to the last section of paving, the concrete on this building was ours.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg>Layout and excavation for the footings</li>
+          <li><svg><use href="#i-check"/></svg>Cast-in-place walls and pedestals</li>
+          <li><svg><use href="#i-check"/></svg>Anchor bolts set for the pedestals</li>
+          <li><svg><use href="#i-check"/></svg>Grade work, forming, prep and the slab</li>
+          <li><svg><use href="#i-check"/></svg>Sidewalks, patios, paving and dumpster enclosure</li>
+        </ul>
+      </div>
+      <div class="case-shots">
+        <button type="button" class="shot" data-i="16"><img loading="lazy" alt="McNabb Elevate footing excavation" src="https://esperanzaconcretedesign.com/assets/projects/mcnabb-elevate/16.jpg"><span>Footings</span></button>
+        <button type="button" class="shot tall" data-i="21"><img loading="lazy" alt="Curved sidewalk poured at McNabb Elevate" src="https://esperanzaconcretedesign.com/assets/projects/mcnabb-elevate/21.jpg"><span>Curved sidewalk</span></button>
+        <button type="button" class="shot" data-i="13"><img loading="lazy" alt="McNabb Elevate slab prep with vapor barrier" src="https://esperanzaconcretedesign.com/assets/projects/mcnabb-elevate/13.jpg"><span>Slab prep</span></button>
+        <button type="button" class="shot" data-i="9"><img loading="lazy" alt="Concrete pump placing the McNabb Elevate slab" src="https://esperanzaconcretedesign.com/assets/projects/mcnabb-elevate/09.jpg"><span>The pour</span></button>
+        <button type="button" class="shot" data-i="1"><img loading="lazy" alt="Finished McNabb Elevate building with site concrete" src="https://esperanzaconcretedesign.com/assets/projects/mcnabb-elevate/01.jpg"><span>Finished, with all site concrete</span></button>
+      </div>
+      <div class="case-end"><button type="button" data-open="mcnabb-elevate">All 25 photos</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="why-h" style="padding-top:clamp(3rem,6vw,5rem)">
+  <div class="wrap">
+    <div class="head"><div><h2 id="why-h">Why builders hand us the concrete.</h2></div></div>
+    <div class="bento">
+      <div class="tile photo t1">
+        <video class="bg" muted loop playsinline preload="none" data-src="https://esperanzaconcretedesign.com/assets/hero/hero-3-blackberry.mp4" poster="https://esperanzaconcretedesign.com/assets/projects/blackberry-mountain/07.jpg"></video>
+        <h3>Mountainside foundations to commercial site packages.</h3>
+        <p>The same crew pours a home foundation in Walland and a full site package in Knoxville.</p>
+        <div class="steps-mini"><span>Layout</span><span>Excavation</span><span>Forming</span><span>Rebar</span><span>Placement</span><span>Finish</span></div>
+      </div>
+      <div class="tile t2"><div class="icon"><svg><use href="#i-bolt"/></svg></div><h3>Built to mobilize fast</h3><p>Crews ready when your schedule is.</p></div>
+      <div class="tile t3"><div class="icon"><svg><use href="#i-shield"/></svg></div><h3>Licensed &amp; insured</h3><p>Free estimates on every project, commercial or residential.</p></div>
+      <div class="tile t4"><span class="big">16</span><h3 style="margin-top:.8rem">Projects documented by drone</h3><p>Every featured job comes with aerial photos and video, so you can see the work before you hire.</p></div>
+      <div class="tile photo t5"><img class="bg" loading="lazy" alt="" src="https://esperanzaconcretedesign.com/assets/projects/sequoyah-hills-riverfront/17.jpg"><h3>Clear communication, reliable timelines</h3><p>Concrete placed right the first time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projects" aria-labelledby="proj-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2 id="proj-h">Recent projects</h2>
+        <p class="sub">Drone footage and photos from jobs poured across East Tennessee. Open any project for the full set.</p>
+      </div>
+      <div class="filter" id="filter" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="light sec review" id="area" aria-label="Review and service area">
+  <div class="wrap">
+    <blockquote>
+      <div class="stars" aria-label="Five out of five stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+      <p>“The crew was always professional, on time and courteous. It was relieving how skilled every crew member was with every detail of the project.”</p>
+      <cite><span class="av">LG</span><span><b>Lupe G.</b> · Inground pool, Knoxville · Verified HomeAdvisor review</span></cite>
+    </blockquote>
+    <ul class="towns" aria-label="Service area">
+      <li>Knoxville</li><li>Maryville</li><li>Farragut</li><li>Oak Ridge</li><li>Sevierville</li><li>Lenoir City</li><li>Clinton</li><li>Alcoa</li><li>Walland</li><li>Dandridge</li><li>Madisonville</li><li>Oneida</li>
+    </ul>
+    <p class="towns-note">Don't see your town? We very likely cover it. Call <a href="tel:+18657733069">(865) 773-3069</a>.</p>
+  </div>
+</section>
+
+<section class="sec" id="calculator" aria-labelledby="calc-h">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2 id="calc-h">How much concrete is that?</h2>
+        <p class="sub">Rough out the pour before you call. Drag the sliders, then send the numbers straight to us with your plans.</p>
+      </div>
+      <div class="filter" id="calcModes" role="group" aria-label="What are you pouring?">
+        <button type="button" data-m="slab" aria-pressed="true">Slab</button>
+        <button type="button" data-m="footing" aria-pressed="false">Footing</button>
+        <button type="button" data-m="wall" aria-pressed="false">Wall</button>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div class="calc-viz">
+        <div class="calc-out">
+          <div class="lab" id="cLab">Slab volume</div>
+          <div class="big" aria-live="polite"><span id="cYd">0</span><small>yd³</small></div>
+          <div class="trucks"><svg><use href="#i-truck"/></svg><span id="cTrucks">About 2 truckloads</span></div>
+        </div>
+        <svg id="calcSvg" viewBox="0 0 640 420" role="img" aria-label="3D sketch of the pour, sized to your numbers">
+          <ellipse id="cShadow" cx="320" cy="330" rx="200" ry="26" fill="rgba(0,0,0,.55)" filter="url(#blur)"/>
+          <defs><filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+            <linearGradient id="gTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6e4de"/><stop offset="1" stop-color="#c3c0b8"/></linearGradient>
+            <linearGradient id="gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a19e96"/><stop offset="1" stop-color="#85827b"/></linearGradient>
+            <linearGradient id="gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c7973"/><stop offset="1" stop-color="#64625d"/></linearGradient></defs>
+          <polygon id="fL" fill="url(#gL)"/><polygon id="fR" fill="url(#gR)"/><polygon id="fT" fill="url(#gTop)"/>
+          <g id="cJoints" stroke="rgba(60,58,54,.35)" stroke-width="1.2"></g>
+          <g stroke="var(--accent)" stroke-width="1.5" fill="none" stroke-linecap="round"><path id="dimA"/><path id="dimB"/><path id="dimH"/></g>
+          <text id="tA" text-anchor="end"></text><text id="tB"></text><text id="tH" text-anchor="end"></text>
+        </svg>
+      </div>
+      <div class="calc-ctl">
+        <div id="calcRows"></div>
+        <div class="tog"><span><b>Add 10% extra</b><small>Covers waste, spillage and uneven subgrade</small></span><label class="switch"><input type="checkbox" id="cExtra" checked aria-label="Add 10% extra"><span></span></label></div>
+        <div class="calc-act">
+          <p class="calc-note">A rough guide only. We confirm every quantity from your plans.</p>
+          <button type="button" class="btn" id="cSend">Price this pour<span class="arr"><svg><use href="#i-arrow"/></svg></span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="estimate" aria-labelledby="est-h" style="padding-top:clamp(4.5rem,6vw,5.5rem)">
+  <div class="wrap est-grid">
+    <div>
+      <h2 id="est-h">Send the plans. We'll price the concrete.</h2>
+      <p class="sub">Three quick steps. Attach your plan set or a few photos and we'll reach out to set up a visit. Free estimates on every project.</p>
+      <div class="contact">
+        <a href="tel:+18657733069"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><small>Call or text</small><b>(865) 773-3069</b></span></a>
+        <a href="mailto:jake@esperanzacd.com"><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small>Email</small><b>jake@esperanzacd.com</b></span></a>
+        <div><span class="ic"><svg><use href="#i-pin"/></svg></span><span><small>Based in</small><b>Knoxville, TN</b></span></div>
+      </div>
+    </div>
+
+    <div class="form">
+      <form id="est" novalidate>
+        <div class="prog"><span id="progTxt">Step 1 of 3</span><span class="bar"><i id="progBar"></i></span></div>
+
+        <div class="step on" data-step="1">
+          <h3>What are you building?</h3>
+          <p class="hint">Pick one, then tap everything in the concrete scope.</p>
+          <p class="from-calc" id="fromCalc" hidden><svg><use href="#i-check"/></svg><span></span></p>
+          <div class="kinds">
+            <label class="kind"><input type="radio" name="kind" value="Commercial" checked><span><svg><use href="#i-building"/></svg><b>Commercial</b><small>Buildings, developments, site packages</small></span></label>
+            <label class="kind"><input type="radio" name="kind" value="Residential"><span><svg><use href="#i-home"/></svg><b>Residential</b><small>Homes, driveways, patios, pools</small></span></label>
+          </div>
+          <span class="lbl">Scope</span>
+          <div class="chips">
+            <label><input type="checkbox" name="scope" value="Foundations"><span>Foundations</span></label>
+            <label><input type="checkbox" name="scope" value="Slab"><span>Slab</span></label>
+            <label><input type="checkbox" name="scope" value="Site concrete"><span>Site concrete</span></label>
+            <label><input type="checkbox" name="scope" value="Flatwork"><span>Flatwork</span></label>
+            <label><input type="checkbox" name="scope" value="Retaining walls"><span>Retaining walls</span></label>
+            <label><input type="checkbox" name="scope" value="Excavation & layout"><span>Excavation &amp; layout</span></label>
+          </div>
+        </div>
+
+        <div class="step" data-step="2">
+          <h3>Tell us about the job</h3>
+          <p class="hint">Plans help us price it right, but a description works too.</p>
+          <div class="two">
+            <div><label class="lbl" for="loc">Project location</label><input class="fld" id="loc" name="location" placeholder="City or address"><span class="err" data-err="location"></span></div>
+            <div><label class="lbl" for="when">Timing</label><select class="fld" id="when" name="timing"><option>As soon as possible</option><option>Within 1–3 months</option><option>3–6 months out</option><option>Budgeting for now</option></select></div>
+          </div>
+          <label class="lbl" for="det">Details</label>
+          <textarea class="fld" id="det" name="details" placeholder="Building type, square footage, anything special about the site…"></textarea>
+          <span class="lbl">Plans, drawings or photos</span>
+          <label class="dz" id="dz"><span class="ic"><svg><use href="#i-up"/></svg></span><span><b>Drop files or browse</b><small>PDF, DWG, JPG, PNG or ZIP</small></span><input type="file" multiple accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.png,.heic,.zip" aria-label="Attach plans or photos"></label>
+          <ul class="files" id="files"></ul>
+        </div>
+
+        <div class="step" data-step="3">
+          <h3>Where should we send the estimate?</h3>
+          <p class="hint">We'll reach out to set up a visit.</p>
+          <div class="two">
+            <div><label class="lbl" for="nm">Name</label><input class="fld" id="nm" name="name" autocomplete="name"><span class="err" data-err="name"></span></div>
+            <div><label class="lbl" for="co">Company <span style="color:var(--dim)">(optional)</span></label><input class="fld" id="co" name="company" autocomplete="organization"></div>
+          </div>
+          <div class="two">
+            <div><label class="lbl" for="ph">Phone</label><input class="fld" id="ph" name="phone" type="tel" inputmode="tel" autocomplete="tel"><span class="err" data-err="contact"></span></div>
+            <div><label class="lbl" for="em">Email</label><input class="fld" id="em" name="email" type="email" autocomplete="email"></div>
+          </div>
+        </div>
+
+        <div class="nav-btns">
+          <button type="button" class="back off" id="back">← Back</button>
+          <button type="submit" class="btn" id="next"><span id="nextTxt">Continue</span><span class="arr"><svg><use href="#i-arrow"/></svg></span></button>
+        </div>
+      </form>
+      <div class="done" id="done" role="status">
+        <div class="ok"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5L19.5 7"/></svg></div>
+        <h3>Request sent</h3>
+        <p id="doneMsg">Thanks. We'll review the scope and reach out to set up a visit.</p>
+        <p class="note">Design concept: in the live site this sends to jake@esperanzacd.com with every file attached.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="#top"><img src="https://esperanzaconcretedesign.com/assets/logo-truck.png" alt="" width="44" height="23"><span>Esperanza Concrete Design</span></a>
+      <p>Quality and experience, poured into every project across Knoxville and East Tennessee.</p>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="#services">Foundations</a></li><li><a href="#services">Slabs</a></li><li><a href="#services">Site concrete</a></li><li><a href="#services">Retaining walls</a></li><li><a href="#services">Flatwork</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#projects">Projects</a></li><li><a href="#before-after">Before &amp; after</a></li><li><a href="#area">Service area</a></li><li><a href="#calculator">Concrete calculator</a></li><li><a href="#estimate">Free estimate</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+18657733069">(865) 773-3069</a></li><li><a href="mailto:jake@esperanzacd.com">jake@esperanzacd.com</a></li><li>Knoxville, TN</li></ul></div>
+  </div>
+  <div class="wordmark" aria-hidden="true">ESPERANZA</div>
+  <div class="wrap legal"><span>© 2026 Esperanza Concrete Design. Licensed &amp; insured.</span><span>Website concept by <a href="https://afterringhq.com">AfterRing</a></span></div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a href="tel:+18657733069"><svg><use href="#i-phone"/></svg>Call</a>
+  <a href="#estimate"><svg><use href="#i-up"/></svg>Send plans</a>
+</nav>
+
+<dialog class="lb" id="lb" aria-labelledby="lbTitle">
+  <div class="lb-top">
+    <h3 id="lbTitle">Project<small></small></h3>
+    <span class="lb-count" id="lbCount"></span>
+    <button class="icon-btn" type="button" id="lbClose" aria-label="Close gallery"><svg><use href="#i-x"/></svg></button>
+  </div>
+  <div class="lb-stage">
+    <button class="icon-btn lb-prev" type="button" id="lbPrev" aria-label="Previous photo"><svg><use href="#i-left"/></svg></button>
+    <img id="lbImg" alt="">
+    <button class="icon-btn lb-next" type="button" id="lbNext" aria-label="Next photo"><svg><use href="#i-right"/></svg></button>
+  </div>
+  <div class="lb-thumbs" id="lbThumbs"></div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+document.documentElement.classList.add('js');
+const SITE='https://esperanzaconcretedesign.com/assets/';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const pad=n=>String(n).padStart(2,'0');
+
+/* real project data from esperanzaconcretedesign.com/projects */
+const P=[
+ {id:'mcnabb-elevate',name:'McNabb Elevate Program',loc:'Knoxville',type:'Commercial',scopes:'Full scope, layout to site paving',cover:1,imgs:[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25]},
+ {id:'ktvaecu-strawberry-plains',name:'Knoxville TVA Employees Credit Union',loc:'Strawberry Plains',type:'Commercial',scopes:'Foundations, slabs',cover:1,imgs:[1,9,8,7,2,3,4,5,6]},
+ {id:'blackberry-mountain',name:'Blackberry Mountain Residence',loc:'Walland',type:'Residential',scopes:'Foundations, foundation walls',cover:7,imgs:[7,11,8,9,10,2,3,1,4,5,6]},
+ {id:'north-gallaher-view',name:'North Gallaher View Development',loc:'Knoxville',type:'Commercial',scopes:'Foundations, slabs, site concrete',cover:1,imgs:[1,10,8,9,2,3,4,11,12,13,14,15,16,5,6,7]},
+ {id:'anderson-county-eoc',name:'Anderson County Emergency Operations Center',loc:'Clinton',type:'Commercial',scopes:'Foundations, slabs',cover:8,imgs:[8,2,1,3,4,5,6,7,9],live:true},
+ {id:'sequoyah-hills-riverfront',name:'Sequoyah Hills Riverfront Home',loc:'Knoxville',type:'Residential',scopes:'Foundations, slabs, site concrete',cover:17,imgs:[17,7,8,9,2,1,3,4,5,6,10,11,12,13,14,15,16,18,19,20]},
+ {id:'kase-warehouse',name:'Kase Warehouse and Office',loc:'Knoxville',type:'Commercial',scopes:'Foundations, slabs, site concrete',cover:8,imgs:[8,1,6,7,9,3,4,5,10,11,12,13,2,14,15,16,17,18]},
+ {id:'all-occasions',name:'All Occasions Party Rental',loc:'Knoxville',type:'Commercial',scopes:'Slabs',cover:1,imgs:[1,11,14,12,13,15,16,17,2,3,4,5,7,6,8,9,10]},
+ {id:'windriver-lakefront',name:'Windriver Lakefront Home',loc:'Lenoir City',type:'Residential',scopes:'Driveway & exterior slabs',cover:2,imgs:[2,1,6,3,4,5]},
+ {id:'sullins-eye-care',name:'Sullins Eye Care',loc:'Madisonville',type:'Commercial',scopes:'Foundations, slab, civil',cover:1,imgs:[1,8,9,5,6,7,2,3,4]},
+ {id:'erin-drive',name:'Erin Drive Development',loc:'Knoxville',type:'Commercial',scopes:'Foundation, slab, civil',cover:2,imgs:[2,1,3,4]},
+ {id:'smalls-sliders',name:'Smalls Sliders',loc:'Knoxville',type:'Commercial',scopes:'Foundations, slab, civil',cover:7,imgs:[7,1,2,3,4,5,8,6,9,10,11,12]},
+ {id:'residential-wall-driveway',name:'Retaining Wall & Driveway',loc:'Dandridge',type:'Residential',scopes:'Retaining walls, flatwork',cover:1,imgs:[1,11,12,13,2,3,4,5,6,7,8,10,9]},
+ {id:'residential-pool-deck',name:'Residential Pool Deck',loc:'Knoxville',type:'Residential',scopes:'Pool deck & patio',cover:2,imgs:[2,1,3,4,5,6]},
+ {id:'elks-community-center',name:'Elks Community Center',loc:'Oak Ridge',type:'Commercial',scopes:'Slabs',cover:3,imgs:[3,1,2],live:true},
+ {id:'tcat-oneida',name:'TCAT Oneida',loc:'Oneida',type:'Commercial',scopes:'Full concrete scope',cover:3,imgs:[3,1,2]},
+];
+const byId=Object.fromEntries(P.map(p=>[p.id,p]));
+const img=(id,n,th)=>`${SITE}projects/${id}/${pad(n)}${th?'-th':''}.jpg`;
+
+/* smooth scroll */
+let lenis=null;
+if(!RM&&window.Lenis){
+  lenis=new Lenis({lerp:.1,smoothWheel:true});
+  if(window.gsap&&window.ScrollTrigger){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+  else{(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now())}
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=a.getAttribute('href');if(t.length<2)return;const el=document.querySelector(t);if(!el)return;e.preventDefault();scrollToEl(el);history.replaceState(null,'',t)});
+function scrollToEl(el){if(lenis){lenis.resize();lenis.scrollTo(el,{duration:1.4})}else el.scrollIntoView({behavior:RM?'auto':'smooth'})}
+
+/* nav hides on scroll down, returns on scroll up */
+(()=>{let last=0;const nav=$('#nav'),mbar=$('#mbar');
+  addEventListener('scroll',()=>{const y=scrollY;if(y>innerHeight*.6&&y>last+4)nav.classList.add('hide');else if(y<last-4||y<innerHeight*.6)nav.classList.remove('hide');mbar.classList.toggle('on',y>innerHeight*.7);last=y},{passive:true});})();
+
+/* hero reel */
+const CLIPS=[['hero-1-mcnabb.mp4','McNabb Elevate Program','Knoxville, TN'],['hero-2-ktva.mp4','TVA Employees Credit Union','Strawberry Plains, TN'],['hero-3-blackberry.mp4','Blackberry Mountain Residence','Walland, TN'],['hero-4-alloccasions.mp4','All Occasions Party Rental','Knoxville, TN'],['hero-5-gallaher.mp4','North Gallaher View','Knoxville, TN']];
+(()=>{
+  const vids=[$('#vA'),$('#vB')];let cur=0,which=0;
+  const bars=$('#reelBars');
+  CLIPS.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',`Play ${c[1]}`);b.innerHTML='<i></i>';b.onclick=()=>go(i);bars.append(b)});
+  const bs=$$('button',bars);
+  const mark=()=>{bs.forEach((b,i)=>{b.setAttribute('aria-current',i===cur);b.classList.toggle('done',i<cur);b.style.setProperty('--p','0%')});$('#reelName').innerHTML=`${CLIPS[cur][1]}<span>${CLIPS[cur][2]}</span>`;$('#reelIdx').textContent=`${cur+1} / ${CLIPS.length}`};
+  function go(i){cur=(i+CLIPS.length)%CLIPS.length;const nx=vids[which^1],now=vids[which];nx.src=SITE+'hero/'+CLIPS[cur][0];nx.load();nx.play().catch(()=>{});nx.oncanplay=()=>{nx.oncanplay=null;nx.classList.add('on');now.classList.remove('on');setTimeout(()=>now.pause(),1300);which^=1};mark()}
+  vids.forEach(v=>{v.addEventListener('timeupdate',()=>{if(v!==vids[which]||!v.duration)return;bs[cur].style.setProperty('--p',(v.currentTime/v.duration*100)+'%')});v.addEventListener('ended',()=>{if(v===vids[which])go(cur+1)})});
+  vids[0].src=SITE+'hero/'+CLIPS[0][0];
+  if(RM)vids[0].removeAttribute('autoplay');else vids[0].play().catch(()=>{});
+  mark();
+  new IntersectionObserver(([e])=>{if(RM)return;const v=vids[which];e.isIntersecting?v.play().catch(()=>{}):v.pause()}).observe($('.hero'));
+})();
+
+/* marquee */
+(()=>{const html=P.map(p=>`<span>${p.name}</span>`).join('');$('#mq').innerHTML=html+html.replace(/<span>/g,'<span aria-hidden="true">')})();
+
+/* statement words */
+(()=>{const el=$('#statement');el.innerHTML=el.textContent.split(' ').map(w=>`<span class="word">${w}</span>`).join(' ')})();
+
+/* services: sticky image swaps as each service reaches the middle of the screen */
+(()=>{
+  const stage=$('#svcStage'),items=$$('.svc');
+  items.forEach((li,i)=>{const src=`${SITE}projects/${li.dataset.img}.jpg`;
+    const f=document.createElement('figure');f.innerHTML=`<img src="${src}" alt="" loading="${i?'lazy':'eager'}"><figcaption>${li.dataset.cap}</figcaption>`;stage.append(f);
+    const m=document.createElement('img');m.className='m-img';m.loading='lazy';m.alt='';m.src=src;li.append(m)});
+  const figs=$$('figure',stage);let cur=-1;
+  function set(i){if(i===cur)return;figs.forEach((f,k)=>{f.classList.remove('was');if(k===cur)f.classList.add('was');f.classList.toggle('on',k===i)});items.forEach((li,k)=>li.classList.toggle('on',k===i));cur=i}
+  set(0);
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(items.indexOf(e.target))}),{rootMargin:'-45% 0px -45% 0px'});
+  items.forEach(li=>io.observe(li));
+})();
+
+/* before / after */
+const PAIRS=[
+ {label:'McNabb Elevate',short:'Footings to finished building',id:'mcnabb-elevate',b:16,a:2,cap:'<b>Footings being formed</b> → <b>finished building and site concrete</b>',loc:'McNabb Elevate Program · Knoxville, TN'},
+ {label:'Sequoyah Hills',short:'Curved forms to finished walls',id:'sequoyah-hills-riverfront',b:6,a:17,cap:'<b>Curved wall forms</b> → <b>the finished walls</b>',loc:'Sequoyah Hills Riverfront Home · Knoxville, TN'},
+ {label:'North Gallaher View',short:'Footing pour to slab',id:'north-gallaher-view',b:8,a:1,cap:'<b>Footing pour</b> → <b>slab placed</b>',loc:'North Gallaher View Development · Knoxville, TN'},
+];
+(()=>{
+  const box=$('#ba'),r=$('#baRange'),tabs=$('#baTabs');let tw=null;
+  const setX=v=>{box.style.setProperty('--x',v+'%');r.value=v};
+  r.addEventListener('input',()=>{if(tw)tw.kill();setX(+r.value)});
+  PAIRS.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===0);b.innerHTML=`<img src="${img(p.id,p.a,1)}" alt="" loading="lazy"><span><b>${p.label}</b><small>${p.short}</small></span>`;b.onclick=()=>{$$('button',tabs).forEach(x=>x.setAttribute('aria-selected',x===b));load(i);hint()};tabs.append(b)});
+  function load(i){const p=PAIRS[i],bf=$('#baBefore'),af=$('#baAfter');bf.src=img(p.id,p.b);bf.alt=`${p.loc}, before`;af.src=img(p.id,p.a);af.alt=`${p.loc}, after`;$('#baCap').innerHTML=p.cap;$('#baLoc').textContent=p.loc}
+  function hint(){if(RM||!window.gsap){setX(50);return}if(tw)tw.kill();const o={v:+r.value};tw=gsap.timeline().to(o,{v:85,duration:.8,ease:'power3.inOut',onUpdate:()=>setX(o.v)}).to(o,{v:18,duration:1.1,ease:'power3.inOut',onUpdate:()=>setX(o.v)}).to(o,{v:50,duration:.9,ease:'power3.out',onUpdate:()=>setX(o.v)})}
+  load(0);setX(50);
+  let played=false;new IntersectionObserver(([e])=>{if(e.isIntersecting&&!played){played=true;hint()}},{threshold:.6}).observe(box);
+})();
+
+/* bento video plays only while visible */
+(()=>{const v=$('.tile video');if(!v||RM)return;new IntersectionObserver(([e])=>{if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()},{threshold:.25}).observe(v)})();
+
+/* projects */
+(()=>{
+  const grid=$('#grid'),f=$('#filter');
+  P.forEach(p=>{const b=document.createElement('button');b.type='button';b.className='card';b.dataset.type=p.type;
+    b.innerHTML=`<div class="ph">${p.live?'<span class="badge"><i></i>In progress</span>':''}<img loading="lazy" src="${img(p.id,p.cover,1)}" alt="${p.name}"><span class="view">View ${p.imgs.length} photos</span></div><div class="row"><div><h3>${p.name}</h3><div class="loc">${p.loc}, TN · ${p.scopes}</div></div><span class="count">${p.imgs.length} photos</span></div>`;
+    b.onclick=()=>openLb(p.id,0);grid.append(b)});
+  ['All','Commercial','Residential'].forEach(t=>{const n=t==='All'?P.length:P.filter(p=>p.type===t).length;const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',t==='All');b.innerHTML=`${t}<sup>${n}</sup>`;
+    b.onclick=()=>{$$('button',f).forEach(x=>x.setAttribute('aria-pressed',x===b));$$('.card',grid).forEach(c=>c.classList.toggle('hide',t!=='All'&&c.dataset.type!==t));
+      if(window.ScrollTrigger)ScrollTrigger.refresh();
+      if(window.gsap&&!RM)gsap.fromTo($$('.card:not(.hide)',grid),{opacity:0,y:16},{opacity:1,y:0,duration:.6,stagger:.04,ease:'power3.out'})};f.append(b)});
+})();
+
+/* 3-step estimate form */
+const FILES=[];
+(()=>{
+  const form=$('#est'),steps=$$('.step',form),back=$('#back');let s=1;
+  const fmt=b=>b>1048576?(b/1048576).toFixed(1)+' MB':Math.max(1,Math.round(b/1024))+' KB';
+  function render(){const ul=$('#files');ul.innerHTML='';FILES.forEach((fl,i)=>{const li=document.createElement('li');li.innerHTML=`<svg><use href="#i-file"/></svg><span></span><em>${fmt(fl.size)}</em><button type="button" aria-label="Remove file"><svg><use href="#i-x"/></svg></button>`;$('span',li).textContent=fl.name;$('button',li).onclick=()=>{FILES.splice(i,1);render()};ul.append(li)})}
+  const add=list=>{for(const fl of list)if(!FILES.some(x=>x.name===fl.name&&x.size===fl.size))FILES.push(fl);render()};
+  const dz=$('#dz'),inp=$('input',dz);
+  inp.addEventListener('change',()=>{add(inp.files);inp.value=''});
+  ['dragenter','dragover'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add('over')}));
+  ['dragleave','drop'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove('over')}));
+  dz.addEventListener('drop',e=>add(e.dataTransfer.files));
+  addEventListener('dragover',e=>e.preventDefault());
+  addEventListener('drop',e=>{e.preventDefault();if(e.target.closest('#dz')||!e.dataTransfer.files.length)return;add(e.dataTransfer.files);go(2);scrollToEl($('#estimate'))});
+  function go(n){s=n;steps.forEach(st=>st.classList.toggle('on',+st.dataset.step===s));back.classList.toggle('off',s===1);$('#progTxt').textContent=`Step ${s} of 3`;$('#progBar').style.width=(s/3*100)+'%';$('#nextTxt').textContent=s===3?'Request free estimate':'Continue'}
+  back.onclick=()=>go(s-1);
+  window.estGo=go;
+  const err=(k,m,el)=>{$(`[data-err="${k}"]`).textContent=m||'';if(el)el.classList.toggle('bad',!!m);return !m};
+  form.addEventListener('submit',e=>{e.preventDefault();
+    if(s===1){go(2);setTimeout(()=>$('#loc').focus({preventScroll:true}),60);return}
+    if(s===2){if(!err('location',$('#loc').value.trim()?'':'Add the city or address of the project.',$('#loc'))){$('#loc').focus();return}go(3);setTimeout(()=>$('#nm').focus({preventScroll:true}),60);return}
+    const ok1=err('name',$('#nm').value.trim()?'':'Add your name so we know who to call.',$('#nm'));
+    const ok2=err('contact',($('#ph').value.trim()||$('#em').value.trim())?'':'Add a phone number or email so we can reach you.',$('#ph'));
+    if(!ok1){$('#nm').focus();return}if(!ok2){$('#ph').focus();return}
+    const first=$('#nm').value.trim().split(' ')[0];
+    $('#doneMsg').textContent=`Thanks, ${first}. ${FILES.length?`Your ${FILES.length} file${FILES.length>1?'s are':' is'} attached. `:''}We'll review the scope for ${$('#loc').value.trim()} and reach out to set up a visit.`;
+    form.hidden=true;$('#done').classList.add('on');
+  });
+})();
+
+/* lightbox */
+const lb=$('#lb'),lbImg=$('#lbImg'),lbT=$('#lbThumbs');let lbP=null,lbI=0,lastF;
+function openLb(id,i){lbP=byId[id];lbI=Math.max(0,i);lastF=document.activeElement;
+  $('#lbTitle').firstChild.textContent=lbP.name;$('#lbTitle small').textContent=`${lbP.loc}, TN · ${lbP.scopes}`;
+  lbT.innerHTML='';lbP.imgs.forEach((n,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',`Photo ${k+1}`);b.innerHTML=`<img src="${img(lbP.id,n,1)}" alt="" loading="lazy">`;b.onclick=()=>show(k);lbT.append(b)});
+  if(lenis)lenis.stop();lb.showModal();show(lbI)}
+function show(k){lbI=(k+lbP.imgs.length)%lbP.imgs.length;const n=lbP.imgs[lbI];lbImg.src=img(lbP.id,n,1);const full=new Image();full.onload=()=>{if(lbP.imgs[lbI]===n)lbImg.src=full.src};full.src=img(lbP.id,n);
+  lbImg.alt=`${lbP.name}, photo ${lbI+1} of ${lbP.imgs.length}`;lbImg.style.animation='none';lbImg.offsetWidth;lbImg.style.animation='';
+  $('#lbCount').textContent=`${lbI+1} / ${lbP.imgs.length}`;$$('button',lbT).forEach((b,j)=>{b.setAttribute('aria-current',j===lbI);if(j===lbI)b.scrollIntoView({block:'nearest',inline:'center'})})}
+$('#lbPrev').onclick=()=>show(lbI-1);$('#lbNext').onclick=()=>show(lbI+1);$('#lbClose').onclick=()=>lb.close();
+lb.addEventListener('close',()=>{if(lenis)lenis.start();lastF&&lastF.focus()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(lbI-1);if(e.key==='ArrowRight')show(lbI+1)});
+let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(lbI+(d<0?1:-1))});
+$$('[data-open]').forEach(b=>b.onclick=()=>openLb(b.dataset.open,0));
+$$('.shot').forEach(s=>s.onclick=()=>openLb('mcnabb-elevate',byId['mcnabb-elevate'].imgs.indexOf(+s.dataset.i)));
+
+/* concrete calculator */
+(()=>{
+  const MODES={
+    slab:{noun:'Slab',scope:'Slab',dims:[['Length','ft',4,200,1,40],['Width','ft',4,200,1,30],['Thickness','in',4,12,1,4]],geo:[0,1,2],ex:5},
+    footing:{noun:'Footing',scope:'Foundations',dims:[['Length','ft',10,600,5,160],['Width','in',12,48,1,20],['Depth','in',8,36,1,12]],geo:[0,1,2],ex:2.2},
+    wall:{noun:'Wall',scope:'Foundations',dims:[['Length','ft',4,400,1,60],['Height','ft',2,12,.5,8],['Thickness','in',6,16,1,8]],geo:[0,2,1],ex:1.4},
+  };
+  const vals={};for(const k in MODES)vals[k]=MODES[k].dims.map(d=>d[5]);
+  let mode='slab';
+  const rows=$('#calcRows'),extra=$('#cExtra');
+  const fmt=n=>n>=100?Math.round(n).toLocaleString():n.toFixed(1);
+  const ft=(v,u)=>u==='in'?v/12:v;
+  function build(){
+    const m=MODES[mode];rows.innerHTML='';
+    m.dims.forEach((d,i)=>{const [lab,u,min,max,step]=d;const id='c'+i;
+      const w=document.createElement('div');w.className='rng';w.style.marginBottom='1.2rem';
+      w.innerHTML=`<div class="rng-top"><label for="${id}">${lab}</label><span class="val"><input class="num" type="number" inputmode="decimal" min="${min}" max="${max}" step="${step}" aria-label="${lab} in ${u==='ft'?'feet':'inches'}"><span class="unit">${u}</span></span></div><input class="sl" type="range" id="${id}" min="${min}" max="${max}" step="${step}">`;
+      const sl=$('.sl',w),num=$('.num',w);
+      const set=(v,from)=>{v=Math.min(max,Math.max(min,+v||min));vals[mode][i]=v;if(from!=='sl')sl.value=v;if(from!=='num')num.value=v;sl.style.setProperty('--p',((v-min)/(max-min)*100)+'%');update()};
+      sl.addEventListener('input',()=>set(sl.value,'sl'));
+      num.addEventListener('input',()=>{if(num.value!=='')set(num.value,'num')});
+      num.addEventListener('blur',()=>set(num.value));
+      rows.append(w);set(vals[mode][i]);
+    });
+    $('#cLab').textContent=m.noun+' volume';
+  }
+  function calc(){const m=MODES[mode];const f=m.dims.map((d,i)=>ft(vals[mode][i],d[1]));const yd=f[0]*f[1]*f[2]/27;const tot=extra.checked?yd*1.1:yd;return{f,yd,tot,trucks:Math.max(1,Math.ceil(tot/10))}}
+  /* the 3D block eases toward its new size */
+  const svg=$('#calcSvg'),fT=$('#fT'),fL=$('#fL'),fR=$('#fR'),J=$('#cJoints');
+  const C=Math.cos(Math.PI/6),S=.5;let cur=null,tgt=null,raf=0,shown=0,target=0,from=null,fromV=0,t0=0;
+  function geom(){const m=MODES[mode],r=calc(),g=m.geo;const a=r.f[g[0]],b=r.f[g[1]],h=r.f[g[2]];const sc=270/Math.max(a,b,h*m.ex);return{a:Math.max(a*sc,18),b:Math.max(b*sc,18),h:Math.min(Math.max(h*sc*m.ex,12),200),ra:a,rb:b,rh:h}}
+  const P=(x,y,z)=>[(x-y)*C,(x+y)*S-z];
+  function draw(g){
+    const {a,b,h}=g;const pts=[P(0,0,0),P(a,0,0),P(a,b,0),P(0,b,0),P(0,0,h),P(a,0,h),P(a,b,h),P(0,b,h)];
+    const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);const ox=345-(Math.min(...xs)+Math.max(...xs))/2,oy=242-(Math.min(...ys)+Math.max(...ys))/2;
+    const Q=(x,y,z)=>{const p=P(x,y,z);return[p[0]+ox,p[1]+oy]};const s=arr=>arr.map(p=>p.map(n=>n.toFixed(1)).join(',')).join(' ');
+    fT.setAttribute('points',s([Q(0,0,h),Q(a,0,h),Q(a,b,h),Q(0,b,h)]));
+    fL.setAttribute('points',s([Q(0,b,0),Q(a,b,0),Q(a,b,h),Q(0,b,h)]));
+    fR.setAttribute('points',s([Q(a,0,0),Q(a,b,0),Q(a,b,h),Q(a,0,h)]));
+    /* saw-cut control joints on slabs, about every 10 ft */
+    let j='';if(mode==='slab'){const nA=Math.min(20,Math.floor(g.ra/10)),nB=Math.min(20,Math.floor(g.rb/10));
+      for(let k=1;k<=nA;k++){if(k*10>=g.ra)break;const x=a*k*10/g.ra,p1=Q(x,0,h),p2=Q(x,b,h);j+=`<line x1="${p1[0]}" y1="${p1[1]}" x2="${p2[0]}" y2="${p2[1]}"/>`}
+      for(let k=1;k<=nB;k++){if(k*10>=g.rb)break;const y=b*k*10/g.rb,p1=Q(0,y,h),p2=Q(a,y,h);j+=`<line x1="${p1[0]}" y1="${p1[1]}" x2="${p2[0]}" y2="${p2[1]}"/>`}}
+    J.innerHTML=j;
+    /* dimension lines */
+    const off=(p,dx,dy)=>[p[0]+dx,p[1]+dy];const o=18;
+    const a1=off(Q(0,b,0),-S*o,C*o),a2=off(Q(a,b,0),-S*o,C*o);$('#dimA').setAttribute('d',`M${a1}L${a2}`);
+    const b1=off(Q(a,0,0),S*o,C*o),b2=off(Q(a,b,0),S*o,C*o);$('#dimB').setAttribute('d',`M${b1}L${b2}`);
+    const h1=off(Q(0,b,0),-o,0),h2=off(Q(0,b,h),-o,0);$('#dimH').setAttribute('d',`M${h1}L${h2}`);
+    const m=MODES[mode],g2=m.geo,d=m.dims,v=vals[mode];const lab=i=>`${v[i]} ${d[i][1]}`;
+    const mid=(p,q)=>[(p[0]+q[0])/2,(p[1]+q[1])/2];
+    const tA=$('#tA'),tB=$('#tB'),tH=$('#tH');const ma=mid(a1,a2),mb=mid(b1,b2),mh=mid(h1,h2);
+    tA.setAttribute('x',ma[0]-10);tA.setAttribute('y',ma[1]+20);tA.textContent=lab(g2[0]);
+    tB.setAttribute('x',mb[0]+10);tB.setAttribute('y',mb[1]+20);tB.textContent=lab(g2[1]);
+    tH.setAttribute('x',mh[0]-10);tH.setAttribute('y',mh[1]+5);tH.textContent=lab(g2[2]);
+    const sh=$('#cShadow');const base=[Q(0,0,0),Q(a,0,0),Q(a,b,0),Q(0,b,0)];const bx=base.map(p=>p[0]),by=base.map(p=>p[1]);
+    sh.setAttribute('cx',(Math.min(...bx)+Math.max(...bx))/2);sh.setAttribute('cy',(Math.min(...by)+Math.max(...by))/2+14);sh.setAttribute('rx',(Math.max(...bx)-Math.min(...bx))/2*.92);sh.setAttribute('ry',Math.max(12,(Math.max(...by)-Math.min(...by))/2*.8));
+  }
+  /* time-based ease, so it lands on the exact number even on a slow device */
+  function tick(now){const k=Math.min(1,(now-t0)/650),e=1-Math.pow(1-k,3);
+    for(const q of ['a','b','h'])cur[q]=from[q]+(tgt[q]-from[q])*e;
+    cur.ra=tgt.ra;cur.rb=tgt.rb;cur.rh=tgt.rh;draw(cur);
+    shown=fromV+(target-fromV)*e;$('#cYd').textContent=fmt(shown);
+    raf=k<1?requestAnimationFrame(tick):0}
+  function update(){if(!rows.children.length)return;const r=calc();tgt=geom();target=r.tot;
+    $('#cTrucks').textContent=r.tot<1?'Less than one truckload':`About ${r.trucks} truckload${r.trucks>1?'s':''} at up to 10 yd³ each`;
+    if(!cur||RM){cur={...tgt};shown=target;draw(cur);$('#cYd').textContent=fmt(shown);return}
+    from={...cur};fromV=shown;t0=performance.now();if(!raf)raf=requestAnimationFrame(tick)}
+  extra.addEventListener('change',update);
+  $$('#calcModes button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;$$('#calcModes button').forEach(x=>x.setAttribute('aria-pressed',x===b));build()});
+  build();
+  /* send the numbers into the estimate form */
+  $('#cSend').onclick=()=>{
+    const m=MODES[mode],r=calc(),v=vals[mode];
+    const sizes=m.dims.map((d,i)=>`${v[i]} ${d[1]}`).join(' × ');
+    const line=`${m.noun}: ${sizes} ≈ ${fmt(r.tot)} yd³${extra.checked?' (with 10% extra)':''}`;
+    const chip=$(`#est input[name="scope"][value="${m.scope}"]`);if(chip)chip.checked=true;
+    const det=$('#det');det.value=det.value.trim()?det.value.trim()+'\n'+line:line;
+    const fc=$('#fromCalc');$('span',fc).textContent='Added from the calculator: '+line;fc.hidden=false;
+    if(window.estGo)window.estGo(1);
+    scrollToEl($('#estimate'));
+    const f=$('.form');f.classList.remove('pulse');void f.offsetWidth;setTimeout(()=>f.classList.add('pulse'),700);
+  };
+})();
+
+/* GSAP motion */
+if(window.gsap&&window.ScrollTrigger&&!RM){
+  gsap.registerPlugin(ScrollTrigger);
+  const h=$('#heroH');
+  h.innerHTML=h.innerHTML.split(/(<em>.*?<\/em>|\s+)/).filter(Boolean).map(t=>/^\s+$/.test(t)?' ':`<span class="w"><span>${t}</span></span>`).join('');
+  gsap.timeline({defaults:{ease:'expo.out'}})
+    .from('#nav',{opacity:0,y:-20,duration:1},.1)
+    .from('#heroH .w > span',{yPercent:110,duration:1.3,stagger:.07},.2)
+    .from('#heroCopy .sub',{opacity:0,y:18,duration:1},'-=.9')
+    .from('#heroCopy .ctas > *',{opacity:0,y:18,duration:1,stagger:.08},'-=.8')
+    .from('.reel',{opacity:0,y:24,duration:1},'-=.9')
+    .from('.facts > span',{opacity:0,y:12,duration:.8,stagger:.06},'-=.8');
+  gsap.to('#heroMedia',{scale:1.12,yPercent:8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero-in',{y:-80,opacity:0,ease:'none',scrollTrigger:{trigger:'.hero',start:'40% top',end:'bottom top',scrub:true}});
+  gsap.to('#statement .word',{opacity:1,stagger:.05,ease:'none',scrollTrigger:{trigger:'#statement',start:'top 80%',end:'bottom 45%',scrub:true}});
+  $$('.head h2, .ba-side h2').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 90%'}}));
+  gsap.from('.tile',{y:50,opacity:0,duration:1.1,stagger:.08,ease:'expo.out',scrollTrigger:{trigger:'.bento',start:'top 85%'}});
+  ScrollTrigger.batch('.card',{start:'top 92%',once:true,onEnter:b=>gsap.from(b,{y:40,opacity:0,duration:1,stagger:.06,ease:'expo.out'})});
+  gsap.from('.review blockquote p',{y:30,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.review',start:'top 78%'}});
+  gsap.from(['.calc-viz','.calc-ctl'],{y:50,opacity:0,duration:1.1,stagger:.1,ease:'expo.out',scrollTrigger:{trigger:'.calc-grid',start:'top 85%'}});
+  gsap.from('.towns li',{y:14,opacity:0,duration:.7,stagger:.035,ease:'power3.out',scrollTrigger:{trigger:'.towns',start:'top 92%'}});
+  gsap.from('.wordmark',{yPercent:50,ease:'none',scrollTrigger:{trigger:'footer',start:'top bottom',end:'bottom bottom',scrub:true}});
+  ScrollTrigger.matchMedia({'(min-width: 901px)':()=>{
+    const track=$('#caseTrack');const dist=()=>track.scrollWidth-innerWidth;
+    gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#case',start:'top top',end:()=>'+='+dist(),pin:'#casePin',scrub:1,invalidateOnRefresh:true,anticipatePin:1}});
+  }});
+  addEventListener('load',()=>{if(lenis)lenis.resize();ScrollTrigger.refresh()});
+}else{$$('#statement .word').forEach(w=>w.style.opacity=1)}
+
+/* deep links land instantly */
+if(location.hash){addEventListener('load',()=>{const t=document.querySelector(location.hash);if(t){if(lenis)lenis.scrollTo(t,{immediate:true});else t.scrollIntoView()}})}
+</script>
+</body>
+</html>

@@ -373,9 +373,12 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radiu
 .final .full{grid-column:1/-1}
 .final form .btn{height:50px;border-radius:14px}
 .final .note{font-size:.8rem;color:#5d6684;margin-top:16px;position:relative}
-.form-err{font-size:.86rem;color:#dc2626;text-align:center;padding:0 8px}
+.form-err{font-size:.9rem;color:var(--ink);text-align:center;padding:14px 12px 10px;line-height:1.5}
 .form-err:empty{display:none}
-.form-err a{color:inherit;text-decoration:underline}
+.form-err b{display:block;color:#dc2626;font-weight:500}
+.form-err .btn{display:flex;width:fit-content;margin:12px auto 8px;color:#fff}
+.form-err small{display:block;color:var(--muted);font-size:.82rem}
+.form-err small a{color:inherit;text-decoration:underline;user-select:all}
 .ok{grid-column:1/-1;display:none;padding:28px;text-align:center}
 .ok svg{width:42px;height:42px;margin:0 auto 10px;color:var(--green)}
 .ok b{display:block;font-size:1.2rem;font-weight:500;letter-spacing:-.02em;margin-bottom:4px}
@@ -446,6 +449,7 @@ body,nav,.hcard,.b,.calc-l,.plan,.btn-gray{transition:background-color .35s,colo
 [data-theme=dark] .final form{background:rgba(18,23,37,.85);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 24px 50px -24px rgba(0,0,0,.7)}
 [data-theme=dark] .final input,[data-theme=dark] .final select{background-color:#0d111c;color:var(--ink)}
 [data-theme=dark] .final input:focus,[data-theme=dark] .final select:focus{background-color:#111727}
+[data-theme=dark] .form-err b{color:#f87171}
 [data-theme=dark] .wordmark{background:linear-gradient(180deg,#1a2030,rgba(26,32,48,0));-webkit-background-clip:text;background-clip:text}
 [data-theme=dark] .plan.pro{box-shadow:0 0 0 1px var(--line),0 30px 60px -30px rgba(59,91,253,.35)}
 /* phone goes iOS dark too */
@@ -952,7 +956,8 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px
 </footer>
 
 <script>
-const CONFIG = { email: 'samy@afterringhq.com', care: 49 };
+// formspree: a Formspree form ID (public, not a secret). While empty, the form sends through FormSubmit.
+const CONFIG = { email: 'samy@afterringhq.com', care: 49, formspree: '' };
 const $ = id => document.getElementById(id);
 $('yr').textContent = new Date().getFullYear();
 $('careNum').textContent = CONFIG.care;
@@ -1033,33 +1038,48 @@ $('heroForm').addEventListener('submit', e => {
   setTimeout(() => $('form').name.focus({preventScroll:true}), 700);
 });
 
-// form -> FormSubmit (emails each request to CONFIG.email)
+// form -> emails each request to CONFIG.email (Formspree once CONFIG.formspree is set, else FormSubmit).
+// Gives up after SEND_TIMEOUT so nobody waits forever, then offers an email with their details filled in.
+const SEND_TIMEOUT = 15000;
+async function sendRequest(d, signal){
+  const [url, extra] = CONFIG.formspree
+    ? [`https://formspree.io/f/${CONFIG.formspree}`, {}]
+    : [`https://formsubmit.co/ajax/${CONFIG.email}`, { _template: 'table' }];
+  const res = await fetch(url, {
+    method: 'POST', signal,
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify({
+      _subject: `Free website sample request: ${d.business}`,
+      _replyto: d.email, ...extra,
+      Name: d.name, Business: d.business, Email: d.email, Type: d.trade, City: d.city || '-', Website: d.website || '-',
+      Page: location.href
+    })
+  });
+  const j = await res.json().catch(() => ({}));
+  if (signal.aborted || !res.ok || String(j.success) === 'false') throw new Error(j.message || j.error || 'send failed');
+}
 $('form').addEventListener('submit', async e => {
   e.preventDefault();
   const f = e.target, btn = $('formBtn'), err = $('formErr');
   const d = Object.fromEntries(new FormData(f));
   if (d._honey) return; // bot
+  const label = t => { btn.firstChild.textContent = t; };
   err.textContent = '';
-  btn.disabled = true; btn.style.opacity = .6; btn.firstChild.textContent = 'Sending… ';
+  btn.disabled = true; btn.style.opacity = .6; label('Sending… ');
+  const ctl = new AbortController();
+  const slow = setTimeout(() => label('Still sending… '), 5000);
+  const stop = setTimeout(() => ctl.abort(), SEND_TIMEOUT);
   try {
-    const res = await fetch(`https://formsubmit.co/ajax/${CONFIG.email}`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({
-        _subject: `Free website sample request: ${d.business}`,
-        _template: 'table',
-        _replyto: d.email,
-        Name: d.name, Business: d.business, Email: d.email, Type: d.trade, City: d.city || '-', Website: d.website || '-',
-        Page: location.href
-      })
-    });
-    const j = await res.json().catch(() => ({}));
-    if (!res.ok || String(j.success) === 'false') throw new Error(j.message || 'send failed');
+    await sendRequest(d, ctl.signal);
     [...f.children].forEach(c => { if (c.id !== 'ok') c.style.display = 'none'; });
     $('ok').style.display = 'block';
   } catch (_) {
-    btn.disabled = false; btn.style.opacity = 1; btn.firstChild.textContent = 'Get my free sample ';
-    err.innerHTML = `Something went wrong. Please email us at <a href="mailto:${CONFIG.email}?subject=${encodeURIComponent('Free website sample: ' + (d.business||''))}">${CONFIG.email}</a> instead.`;
+    btn.disabled = false; btn.style.opacity = 1; label('Try again ');
+    const body = `Hi, I'd like a free website sample.\r\n\r\nName: ${d.name}\r\nBusiness: ${d.business}\r\nEmail: ${d.email}\r\nType: ${d.trade}\r\nCity: ${d.city || '-'}\r\nWebsite: ${d.website || '-'}\r\n`;
+    const href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('Free website sample: ' + d.business)}&body=${encodeURIComponent(body)}`;
+    err.innerHTML = `<b>Sorry, that didn't go through.</b>Please email us instead. Your details are already filled in.<a class="btn btn-orange" href="${href}">Email my request</a><small>or write to <a href="mailto:${CONFIG.email}">${CONFIG.email}</a></small>`;
+  } finally {
+    clearTimeout(slow); clearTimeout(stop);
   }
 });
 

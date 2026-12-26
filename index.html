@@ -130,7 +130,7 @@ input{width:100%;height:54px;padding:0 1rem;border:1px solid #56617c;border-radi
   </ol></div></section>
 <section class="own pad" id="yours"><div class="wrap">
   <div><h2>You pay once, and it’s yours.</h2><p>The site is yours. The web address is in your name. The Google profile stays in your account. There’s no contract.</p>
-  <p>Not happy in the first <span data-t="refund">30</span> days after it goes live? You get your money back. <a href="#refund-text">Read the refund terms</a></p></div>
+  <p>You see your sample before you pay anything. <a href="#refund-text">Read the payment and refund terms</a></p></div>
   <dl>
     <div><dt>The price</dt><dd><span data-price="off">One price. We go through it on the call, once you’ve seen your sample.</span><span data-price="on" hidden><b data-price-text></b></span></dd></div>
     <div><dt>You also pay</dt><dd>The web address, <span data-t="address">about $15 a year</span>, and the texting account if you want automatic texts. Both go straight to those companies.</dd></div>
@@ -162,11 +162,9 @@ input{width:100%;height:54px;padding:0 1rem;border:1px solid #56617c;border-radi
     <p class="fine">We use this to build your sample and get back to you, and for nothing else. <a href="#privacy">Privacy note</a></p>
   </form><div class="sent" id="sent" hidden><h3 tabindex="-1"></h3><p></p></div></div>
 </div></section>
-<section class="terms"><div class="wrap"><h2>Refund terms and privacy</h2><div><details id="refund-text"><summary>The refund terms in full</summary><div>
+<section class="terms"><div class="wrap"><h2>Refund terms and privacy</h2><div><details id="refund-text"><summary>Payment and refund terms in full</summary><div>
     <h3>If your site isn’t live in <span data-t="days">10</span> business days</h3>
     <p>The count starts on the day your photos and details have all arrived. If your site isn’t live by the end of business day <span data-t="days">10</span>, you can have your money back.</p>
-    <h3>If you’re not happy with it</h3>
-    <p>Tell us within <span data-t="refund">30</span> days of the day your site went live and you get your money back.</p>
     <h3>What the <span data-t="days">10</span> days don’t cover</h3>
     <p>Texting. The phone companies must approve your business first. That takes days, it can be refused, and it isn’t up to us. Until it’s approved, your alerts and the review requests go by email.</p>
     <h3>What we pay back</h3>
@@ -197,7 +195,6 @@ const TERMS = {
   monthly: '$49 a month',         // after the first year, if they want it
   changes: '2',                   // small changes a month
   days: '10',                     // business days until it is live
-  refund: '30',                   // days to ask for the money back once it is live
   address: 'about $15 a year',    // the web address, paid by the client
   call: '10-minute'               // the call about the price
 };
